@@ -989,10 +989,23 @@ FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
 $(warning Using default blobs path: $(FP3_PROPRIETARY_PATH).)
 endif
 
+DEVICE_BLOB_VERSION := 4.A.0013.3
+
+GET_BLOBS_CMD = vendor/fairphone/tools/bin/get_blobs.py --device FP3 --build-id $(DEVICE_BLOB_VERSION) --blobs-dir $(FP3_PROPRIETARY_PATH)
+
+# Check the presence of proprietary blobs
+ifeq ("$(wildcard $(FP3_PROPRIETARY_PATH)/device-vendor.mk)","")
+define BLOBS_INSTRUCTION
+Cannot find FP3 binary blobs.
+Please run
+  $(GET_BLOBS_CMD)
+and accept the terms of agreement.
+endef
+$(error $(BLOBS_INSTRUCTION))
+endif
+
 # Call this in the end so that flags if required can be utilized.
 $(call inherit-product, $(FP3_PROPRIETARY_PATH)/device-vendor.mk)
-
-DEVICE_BLOB_VERSION := 4.A.0013.3
 
 # Build some more display components to vendor
 $(call inherit-product, vendor/qcom/opensource/commonsys-intf/display/config/display-interfaces-product.mk)
