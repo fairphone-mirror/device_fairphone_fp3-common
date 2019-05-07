@@ -190,6 +190,12 @@
     </string-array>
 
 
+    <!-- Vibrator pattern for feedback about touching a virtual key -->
+    <integer-array name="config_virtualKeyVibePattern">
+        <item>20</item>
+    </integer-array>
+
+
     <!-- NOTE: All Telephony/IMS/Operator Requirement configs to be added below this line. -->
 
 
