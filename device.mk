@@ -817,6 +817,11 @@ PRODUCT_PACKAGES += \
 	SystemUI \
 
 
+# Set support one-handed mode
+PRODUCT_PRODUCT_PROPERTIES += \
+	ro.support_one_handed_mode=true
+
+
 # Perf
 PRODUCT_COPY_FILES += \
 	$(FP_PATH)/configs/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
