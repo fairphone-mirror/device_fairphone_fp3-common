@@ -15,6 +15,10 @@
 
 FP_PATH := device/fairphone/FP3
 
+# Disable data roaming by default
+PRODUCT_PROPERTY_OVERRIDES += \
+	ro.com.android.dataroaming=false
+
 # Call the vendor setup
 $(call inherit-product-if-exists, vendor/fairphone/fp3-common/device-vendor.mk)
 
