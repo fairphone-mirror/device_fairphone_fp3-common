@@ -26,4 +26,7 @@
     <!--  Define optional package verifier name -->
     <string name="config_optionalPackageVerifierName" translatable="false">seemp.service</string>
 
+    <!-- string indicating if need to show notification emergency dialog at same time -->
+    <string name="config_show_notification_emergency_dialog_type" translatable="false">none</string>
+
 </resources>

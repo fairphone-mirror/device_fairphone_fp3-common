@@ -86,4 +86,7 @@
         <item>12</item>
         <item>13</item>
     </integer-array>
+
+    <!-- Boolean indicating if need to show notification emergency dialog at same time -->
+    <string name="config_show_notification_emergency_dialog_type" translatable="false">vodafone</string>
 </resources>
