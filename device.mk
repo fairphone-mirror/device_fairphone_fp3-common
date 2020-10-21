@@ -381,6 +381,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
 	librmnetctl
 
+# IPV4
+PRODUCT_PROPERTY_OVERRIDES += \
+	persist.vendor.data.profile_update=true
+
 
 # Display
 PRODUCT_PACKAGES += \
