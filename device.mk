@@ -60,6 +60,11 @@ BOOT_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 
 
+# Set system properties identifying the chipset
+PRODUCT_VENDOR_PROPERTIES += ro.soc.manufacturer=QTI
+PRODUCT_VENDOR_PROPERTIES += ro.soc.model=SDM450
+
+
 # We don't have the calibration data as this sort of
 # data can only be generated at the factory so don't generate persist.img
 FP3_SKIP_PERSIST_IMG := true
