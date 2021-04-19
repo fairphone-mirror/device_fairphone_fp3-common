@@ -136,6 +136,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PROPERTY_OVERRIDES += \
 	vendor.audio.spkr_prot.tx.sampling_rate=48000
 
+PRODUCT_PROPERTY_OVERRIDES += \
+	ro.config.vc_call_vol_steps=7
+
 # add dynamic feature flags here
 PRODUCT_PROPERTY_OVERRIDES += \
 	vendor.audio.feature.snd_mon.enable=true \
