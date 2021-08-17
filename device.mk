@@ -167,7 +167,6 @@ PRODUCT_PACKAGES += \
 	libaudio-resampler \
 	libqcompostprocbundle \
 	libqcomvisualizer \
-	libqcomvoiceprocessing \
 	libvolumelistener \
 	tinymix
 
@@ -176,7 +175,6 @@ AUDIO_HAL_PATH := hardware/qcom/audio
 
 # Audio files
 PRODUCT_COPY_FILES += \
-	$(AUDIO_HAL_PATH)/configs/msm8953/audio_effects.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.conf \
 	$(AUDIO_HAL_PATH)/configs/msm8953/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
 	$(AUDIO_HAL_PATH)/configs/msm8953/audio_output_policy.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_output_policy.conf \
 	$(AUDIO_HAL_PATH)/configs/msm8953/audio_platform_info_intcodec.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info_intcodec.xml \
