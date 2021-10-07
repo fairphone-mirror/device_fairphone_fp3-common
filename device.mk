@@ -850,7 +850,6 @@ PRODUCT_PACKAGES += \
 include $(FP_PATH)/utils.mk
 
 # RIL properties
-PRODUCT_PROPERTY_OVERRIDES += rild.libpath=/vendor/lib64/libril-qc-qmi-1.so
 PRODUCT_PROPERTY_OVERRIDES += vendor.rild.libpath=/vendor/lib64/libril-qc-qmi-1.so
 #vendor prop to disable advanced network scanning
 PRODUCT_PROPERTY_OVERRIDES += \
