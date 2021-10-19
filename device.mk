@@ -363,6 +363,15 @@ PRODUCT_PACKAGES += \
 	android.hardware.drm@1.3-service.clearkey
 
 
+# Elabel
+PRODUCT_PACKAGES += \
+	eLabel.html.gz \
+	eLabel1.png \
+	eLabel2.png \
+	FAIRPHONE.html.gz \
+	FAIRPHONE.png
+
+
 # Enable vndk-sp Libraries
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 TARGET_USES_MKE2FS := true
