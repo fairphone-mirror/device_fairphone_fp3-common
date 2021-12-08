@@ -199,6 +199,12 @@ AUDIO_DLKM += audio_machine_ext_sdm450.ko
 PRODUCT_PACKAGES += $(AUDIO_DLKM)
 
 
+# Automation/ATS
+PRODUCT_PACKAGES += \
+	automation_setup \
+	automation_adb_setup
+
+
 # ANT
 PRODUCT_PACKAGES += \
 	AntHalService \
