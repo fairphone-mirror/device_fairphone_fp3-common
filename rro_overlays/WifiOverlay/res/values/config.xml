@@ -79,4 +79,10 @@
     <string translateble="false" name="config_wifiSoftap2gChannelList"></string>
     <!-- Channel list for softap 5G band. Empty means all channels -->
     <string translateble="false" name="config_wifiSoftap5gChannelList"></string>
+
+    <!-- Indicate whether the verbose logging is always on -->
+    <!-- 0: verbose logging controlled by user
+         1: verbose logging on by default for userdebug
+         2: verbose logging on by default for all builds -->
+    <integer translatable="false" name="config_wifiVerboseLoggingAlwaysOnLevel">1</integer>
 </resources>
