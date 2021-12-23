@@ -121,6 +121,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- Config to show 4G+ instead of 4G for all operators -->
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
+
+        <!-- Config to set threshold bandwidth to show 4G+ for all operators -->
+        <int name="lte_plus_threshold_bandwidth_khz_int" value="0"/>
     </carrier_config>
 
     <carrier_config mcc="001" mnc="01">
@@ -391,6 +394,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
       <int name="emergency_notification_delay_int" value="0" />
       <int name="carrier_default_wfc_ims_mode_int" value="2" />
       <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+      <int name="lte_plus_threshold_bandwidth_khz_int" value="20000"/>
     </carrier_config>
 
     <carrier_config mcc="208" mnc="02">
@@ -464,6 +468,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
       <int name="maxImageHeight" value="1944" />
       <int name="maxMessageSize" value="614400" />
       <int name="maxImageWidth" value="2592" />
+      <int name="lte_plus_threshold_bandwidth_khz_int" value="15000"/>
     </carrier_config>
 
     <carrier_config mcc="208" mnc="21">
@@ -549,6 +554,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         </string-array>
         <int name="emergency_notification_delay_int" value="0" />
         <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <int name="lte_plus_threshold_bandwidth_khz_int" value="20000"/>
     </carrier_config>
 
     <carrier_config mcc="214" mnc="06">
