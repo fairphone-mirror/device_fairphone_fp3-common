@@ -77,6 +77,11 @@ PRODUCT_PACKAGES += \
 	update_engine_sideload
 
 
+# APN
+PRODUCT_COPY_FILES += \
+	$(LOCAL_PATH)/apns-conf.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/apns-conf.xml
+
+
 # AVB
 BOARD_AVB_ENABLE := true
 
