@@ -5064,7 +5064,7 @@
   <apn carrier="Vodafone DE IMS"
       mcc="262"
       mnc="09"
-      apn="ims52.testnetz-vd2.de"
+      apn="ims32.testnetz-vd2.de"
       type="ims"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
