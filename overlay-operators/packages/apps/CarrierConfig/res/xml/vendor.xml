@@ -117,7 +117,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- Config for Call Composer Feature support  -->
         <boolean name="carrier_call_composer_supported_bool" value="false"/>
         <!-- Config for explicit call transfer support for an IMS call -->
-        <boolean name="carrier_allow_transfer_ims_call_bool" value="true" />
+        <boolean name="carrier_allow_transfer_ims_call_bool" value="false" />
 
         <!-- Config to show 4G+ instead of 4G for all operators -->
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
