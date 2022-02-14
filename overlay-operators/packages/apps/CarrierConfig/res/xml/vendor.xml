@@ -733,6 +733,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false" />
         <boolean name="editable_wfc_mode_bool" value="false"/>
+        <boolean name="voicemail_notification_persistent_bool" value="true" />
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <boolean name="carrier_vt_available_bool" value="false" />
         <string name="default_vm_number_string">121</string>
