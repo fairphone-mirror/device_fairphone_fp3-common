@@ -2770,22 +2770,11 @@
       user="wap"
       password="wap"
       authtype="1"
-      type="default,supl,dun"
-      protocol="IP"
-      user_editable="0"
-  />
-
-  <apn carrier="Pay Monthly MMS"
-      mcc="234"
-      mnc="15"
-      apn="wap.vodafone.co.uk"
-      user="wap"
-      password="wap"
       mmsc="http://mms.vodafone.co.uk/servlets/mms"
       mmsproxy="212.183.137.12"
       mmsport="8799"
-      type="mms"
-      authtype="1"
+      type="default,supl,mms,dun"
+      protocol="IP"
       user_editable="0"
   />
 
