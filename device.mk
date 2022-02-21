@@ -33,7 +33,7 @@ PRODUCT_BRAND := Fairphone
 
 # Allow using custom and expressive names for our Android flavors while in fact
 # targeting the same model with all of them.
-PRODUCT_BUILD_PROP_OVERRIDES += PRODUCT_MODEL=FP3 PRODUCT_NAME=FP3
+PRODUCT_BUILD_PROP_OVERRIDES += PRODUCT_MODEL=FP3 PRODUCT_NAME=FP3 TARGET_PRODUCT=FP3
 
 # vendor/qcom/proprietary/common/config/device-vendor.mk --> PRODUCT_LIST
 TARGET_BASE_PRODUCT := FP3
