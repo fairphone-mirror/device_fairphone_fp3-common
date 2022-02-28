@@ -454,6 +454,7 @@ PRODUCT_PACKAGES += \
 
 # GPS
 BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := default
+LOC_HIDL_VERSION := 4.0
 
 PRODUCT_PACKAGES += \
 	android.hardware.gnss@2.1-impl-qti:64 \
