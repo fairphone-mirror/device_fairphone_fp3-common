@@ -537,7 +537,7 @@ include $(FP_PATH)/elan_lib/fingerprint/elan_lib.mk
 
 # Fingerprint feature flag
 PRODUCT_COPY_FILES += \
-	frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
+	frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/android.hardware.fingerprint.xml
 
 
 # Framework Detect
