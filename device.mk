@@ -278,8 +278,7 @@ PRODUCT_PACKAGES += \
 	android.hardware.bluetooth.audio@2.0-impl \
 	android.hardware.bluetooth@1.0 \
 	vendor.qti.hardware.bluetooth_audio@2.0 \
-	vendor.qti.hardware.bluetooth_audio@2.1.vendor \
-	vendor.qti.hardware.btconfigstore@1.0.vendor
+	vendor.qti.hardware.bluetooth_audio@2.1.vendor
 
 # Bluetooth Permissions
 PRODUCT_COPY_FILES += \
@@ -336,7 +335,6 @@ PRODUCT_PACKAGES += \
 	camera.device@3.5-impl \
 	camera.device@3.6-external-impl \
 	camera.msm8953 \
-	cameraconfig.txt \
 	libcamera2ndk_vendor \
 	libhal_dbg \
 	libjni_burstpmk \
@@ -426,17 +424,12 @@ PRODUCT_PACKAGES += \
 	gralloc.default \
 	gralloc.msm8953 \
 	hwcomposer.msm8953 \
-	libcomposerextn.qti \
 	libdisplayconfig \
 	libdisplayconfig.qti \
 	libdrm \
 	libgralloc.qti \
-	liblayerext.qti \
 	libqdMetaData \
-	libqdMetaData.system \
 	libqdutils \
-	libsmomo.qti \
-	libsmomoconfig.qti \
 	libvulkan \
 	memtrack.msm8953 \
 	vendor.qti.hardware.display.composer@3.0
