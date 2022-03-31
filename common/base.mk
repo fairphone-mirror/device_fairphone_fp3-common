@@ -237,7 +237,7 @@ ifneq ($(BOARD_AVB_ENABLE), true)
 endif
 
 ifeq ($(TARGET_BUILD_VARIANT),user)
-PRODUCT_DEFAULT_PROPERTY_OVERRIDES+= \
+PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 	ro.adb.secure=1
 endif
 
