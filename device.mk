@@ -241,6 +241,7 @@ PRODUCT_PACKAGES += \
 	android.hardware.boot@1.0-impl.recovery \
 	android.hardware.boot@1.0-service \
 	bootctrl.msm8953 \
+	bootctrl.msm8953.recovery \
 	update_engine \
 	update_engine_client \
 	update_engine_sideload \
@@ -380,6 +381,10 @@ PRODUCT_PACKAGES += \
 # Encryption
 PRODUCT_PROPERTY_OVERRIDES += ro.crypto.allow_encrypt_override=true
 PRODUCT_PROPERTY_OVERRIDES += ro.crypto.volume.filenames_mode=aes-256-cts
+
+
+# Fastbootd
+PRODUCT_PACKAGES += fastbootd
 
 
 # FBE support
