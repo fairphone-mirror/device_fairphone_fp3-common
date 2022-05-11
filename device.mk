@@ -60,6 +60,11 @@ BOOT_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 
 
+# Compile SystemUI on device with `speed`.
+PRODUCT_VENDOR_PROPERTIES += \
+	dalvik.vm.systemuicompilerfilter=speed
+
+
 # Set system properties identifying the chipset
 PRODUCT_VENDOR_PROPERTIES += ro.soc.manufacturer=QTI
 PRODUCT_VENDOR_PROPERTIES += ro.soc.model=SDM450
