@@ -984,8 +984,15 @@ SOONG_CONFIG_qtidisplaycommonsys_displayconfig_enabled := true
 
 
 # Call the proprietary setup
+ifeq ($(FP3_PROPRIETARY_PATH),)
+FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
+$(warning Using default blobs path: $(FP3_PROPRIETARY_PATH).)
+endif
+
 # Call this in the end so that flags if required can be utilized.
-$(call inherit-product, device/fairphone/fp3-proprietary/device-vendor.mk)
+$(call inherit-product, $(FP3_PROPRIETARY_PATH)/device-vendor.mk)
+
+DEVICE_BLOB_VERSION := 4.A.0013.3
 
 # Build some more display components to vendor
 $(call inherit-product, vendor/qcom/opensource/commonsys-intf/display/config/display-interfaces-product.mk)
