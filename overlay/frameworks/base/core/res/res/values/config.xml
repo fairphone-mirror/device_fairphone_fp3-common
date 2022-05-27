@@ -328,4 +328,7 @@
         <item>"evdo:4094,87380,524288,4096,16384,262144"</item>
     </string-array>
 
+    <!-- Default color for notification LED. -->
+    <color name="config_defaultNotificationColor">#FF0000FF</color>
+
 </resources>
