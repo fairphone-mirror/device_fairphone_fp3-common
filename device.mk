@@ -258,9 +258,6 @@ PRODUCT_COPY_FILES += \
 
 
 # Camera
-# Flag to check if Camera HAL binaries are built from source
-TARGET_USE_CAMERA_HAL := false
-
 PRODUCT_PACKAGES += \
 	android.frameworks.displayservice@1.0.vendor \
 	android.hidl.base@1.0.vendor \
