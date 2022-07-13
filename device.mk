@@ -73,11 +73,23 @@ DEVICE_PACKAGE_OVERLAYS += \
 
 # A/B related defines
 AB_OTA_UPDATER := true
-AB_OTA_PARTITIONS += \
-	boot \
+AB_OTA_PARTITIONS := \
+	aboot \
+	cmnlib64 \
+	cmnlib \
+	devcfg \
+	dsp \
 	dtbo \
-	system \
+	keymaster \
+	lksecapp \
+	mdtp \
+	modem \
+	rpm \
+	sbl1 \
+	tz \
 	vbmeta \
+	boot \
+	system \
 	vendor
 
 
