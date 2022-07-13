@@ -52,6 +52,11 @@ endif
 $(warning Build defined as $(BUILD_ID) ($(BUILD_NUMBER)))
 
 
+# Define SPL for boot & vendor
+BOOT_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
+VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
+
+
 # We don't have the calibration data as this sort of
 # data can only be generated at the factory so don't generate persist.img
 FP3_SKIP_PERSIST_IMG := true
