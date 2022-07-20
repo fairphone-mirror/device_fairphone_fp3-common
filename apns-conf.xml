@@ -2328,15 +2328,30 @@
       type="mms"
   />  
 
-  <apn carrier="T-Mobile CZ"
+  <apn carrier="Internet"
+      carrier_id = "2394"
       mcc="230"
       mnc="01"
       apn="internet.t-mobile.cz"
-      user="wap"
-      password="wap"
       type="default,supl"
+      authtype="1"
   />
+
+  <apn carrier="T-Mobile IMS"
+      carrier_id = "2394"
+      mcc="230"
+      mnc="01"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      authtype="1"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+  />
+
   <apn carrier="T-Mobile MMS"
+      carrier_id = "2394"
       mcc="230"
       mnc="01"
       apn="mms.t-mobile.cz"
@@ -2346,7 +2361,37 @@
       mmsproxy="10.0.0.10"
       mmsport="80"
       type="mms"
+      authtype="1"
   />
+
+  <apn carrier="HOS MMS"
+      carrier_id = "2394"
+      mcc="230"
+      mnc="01"
+      apn="hos"
+      mmsc="http://mms"
+      mmsproxy="10.0.0.10"
+      mmsport="80"
+      type="mms"
+      protocol="IPV4V6"
+      authtype="1"
+      bearer_bitmask="18"
+      user_visible="false"
+      user_editable="false"
+  />
+
+  <apn carrier="HOS"
+      mcc="230"
+      mnc="01"
+      apn="hos"
+      type="xcap"
+      protocol="IPV4V6"
+      authtype="1"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
+  />
+
   <apn carrier="O2 internet"
       mcc="230"
       mnc="02"
