@@ -6166,27 +6166,20 @@
       mmsport="9201"
       type="mms"
   />
-  <apn carrier="Planet"
+
+  <apn carrier="Mobilni Internet"
+      carrier_id = "1710"
       mcc="293"
       mnc="41"
       apn="internet"
       user="mobitel"
       password="internet"
-      proxy="213.229.249.40"
-      port="8080"
-      type="default,supl"
-  />
-  <apn carrier="Mobitel MMS"
-      mcc="293"
-      mnc="41"
-      apn="internet"
-      user="mobitel"
-      password="internet"
-      mmsc="http://mms.mobitel.si/servlets/mms"
+      mmsc="http://mms.telekom.si"
       mmsproxy="213.229.249.40"
       mmsport="8080"
-      type="mms"
+      type="default,supl,mms"
   />
+
   <apn carrier="T2"
       mcc="293"
       mnc="64"
