@@ -6029,15 +6029,33 @@
       type="default,supl,mms"
   />
 
-  <apn carrier="T-Mobile MK Internet"
+  <apn carrier="Telekom MK Internet"
+      carrier_id = "2396"
       mcc="294"
       mnc="01"
       apn="internet"
       user="internet"
       password="t-mobile"
-      type="default,supl"
+      type="default,ia,supl"
+      protocol="IPV4V6"
+      authtype="1"
   />
-  <apn carrier="T-Mobile MK MMS"
+
+  <apn carrier="IMS"
+      carrier_id = "2396"
+      mcc="294"
+      mnc="01"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      authtype="1"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
+  />
+
+  <apn carrier="Telekom MK MMS"
+      carrier_id = "2396"
       mcc="294"
       mnc="01"
       apn="mms"
@@ -6047,7 +6065,23 @@
       mmsproxy="62.162.155.227"
       mmsport="8080"
       type="mms"
+      protocol="IPV4V6"
+      authtype="1"
   />
+
+  <apn carrier="HOS"
+      carrier_id = "2396"
+      mcc="294"
+      mnc="01"
+      apn="hos"
+      type="xcap"
+      protocol="IPV4V6"
+      authtype="1"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
+  />
+
    <apn carrier="Cosmofon"
       mcc="294"
       mnc="02"
