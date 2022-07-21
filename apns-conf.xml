@@ -36,8 +36,20 @@
       mcc="202"
       mnc="01"
       apn="internet"
-      type="default,supl"
+      type="default,ia,supl,xcap"
+      protocol="IPV4V6"
   />
+
+  <apn carrier="IMS"
+      mcc="202"
+      mnc="01"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+  />
+
   <apn carrier="HOS"
       mcc="202"
       mnc="01"
@@ -45,12 +57,14 @@
       mmsc="http://mmsc.cosmote.gr:8002"
       mmsproxy="10.10.10.20"
       mmsport="8080"
-      type="mms"
+      type="mms,xcap"
       protocol="IPV4V6"
-      roaming_protocol="IP"
-      bearer_bitmask="18"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
   />
-  <apn carrier="Cosmote Mms"
+
+  <apn carrier="Cosmote MMS"
       mcc="202"
       mnc="01"
       apn="mms"
@@ -59,6 +73,7 @@
       mmsport="8080"
       type="mms"
   />
+
   <apn carrier="Vf Internet"
       mcc="202"
       mnc="05"
