@@ -6123,7 +6123,20 @@
       type="mms"
   />
 
-  <apn carrier="T-Mobile MMS"
+  <apn carrier="Telekom Internet"
+      carrier_id = "2363"
+      mcc="297"
+      mnc="02"
+      apn="tmcg-4g"
+      user="38267"
+      password="38267"
+      type="default,ia,supl"
+      protocol="IPV4V6"
+      authtype="1"
+  />
+
+  <apn carrier="Telekom MMS"
+      carrier_id = "2363"
       mcc="297"
       mnc="02"
       apn="mms"
@@ -6133,17 +6146,9 @@
       mmsproxy="10.0.5.19"
       mmsport="8080"
       type="mms"
+      authtype="1"
   />
-  <apn carrier="T-Mobile Internet"
-      mcc="297"
-      mnc="02"
-      apn="tmcg-wnw"
-      user="38267"
-      password="38267"
-      proxy="10.0.5.19"
-      port="8080"
-      type="default,supl"
-  />
+
   <apn carrier="Telus"
       mcc="302"
       mnc="220"
