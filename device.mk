@@ -389,6 +389,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
 	persist.vendor.data.profile_update=true
 
+PRODUCT_PROPERTY_OVERRIDES += ro.telephony.iwlan_operation_mode=legacy
+
 
 # Display
 PRODUCT_PACKAGES += \
@@ -421,6 +423,9 @@ PRODUCT_PACKAGES += \
 # Disable skip validate
 PRODUCT_PROPERTY_OVERRIDES += \
 	vendor.display.disable_skip_validate=1
+
+PRODUCT_PROPERTY_OVERRIDES += ro.hardware.vulkan=adreno
+PRODUCT_PROPERTY_OVERRIDES += ro.hardware.egl=adreno
 
 
 # Display Properties
@@ -669,6 +674,10 @@ PRODUCT_PACKAGES += \
 	synaptics_dsx.kl \
 	synaptics_dsxv26.kl \
 	synaptics_rmi4_i2c.kl
+
+
+# Keystore
+PRODUCT_PROPERTY_OVERRIDES += ro.hardware.keystore_desede=true
 
 
 # LED packages
