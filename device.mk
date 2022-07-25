@@ -1024,7 +1024,7 @@ FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
 $(warning Using default blobs path: $(FP3_PROPRIETARY_PATH).)
 endif
 
-DEVICE_BLOB_VERSION := 4.A.0013.3
+DEVICE_BLOB_VERSION := 4.A.0016.0
 
 GET_BLOBS_CMD = vendor/fairphone/tools/bin/get_blobs.py --device FP3 --build-id $(DEVICE_BLOB_VERSION) --blobs-dir $(FP3_PROPRIETARY_PATH)
 
