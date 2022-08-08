@@ -461,7 +461,6 @@
   />
 
   <apn carrier="T-Mobile Internet"
-      carrier_id = "2386"
       mcc="204"
       mnc="16"
       apn="smartsites.t-mobile"
@@ -471,7 +470,6 @@
   />
 
   <apn carrier="IMS"
-      carrier_id = "2386"
       mcc="204"
       mnc="16"
       apn="ims"
@@ -484,7 +482,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2386"
       mcc="204"
       mnc="16"
       apn="hos"
@@ -499,7 +496,6 @@
   />
 
   <apn carrier="T-Mobile Internet"
-      carrier_id = "2386"
       mcc="204"
       mnc="16"
       apn=""
@@ -507,7 +503,6 @@
   />
 
   <apn carrier="Tele2 Internet"
-      carrier_id = "2468"
       mcc="204"
       mnc="16"
       apn="smartsites.t-mobile"
@@ -519,7 +514,6 @@
   />
 
   <apn carrier="Tele2 IMS"
-      carrier_id = "2468"
       mcc="204"
       mnc="16"
       apn="ims"
@@ -531,7 +525,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2468"
       mcc="204"
       mnc="16"
       apn="hos"
@@ -546,7 +539,6 @@
   />
 
   <apn carrier="Tele2 Internet"
-      carrier_id = "2468"
       mcc="204"
       mnc="16"
       apn="smartsites.t-mobile"
@@ -558,7 +550,6 @@
   />
 
   <apn carrier="Tele2 IMS"
-      carrier_id = "2468"
       mcc="204"
       mnc="16"
       apn="ims"
@@ -570,7 +561,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2468"
       mcc="204"
       mnc="16"
       apn="hos"
@@ -1006,7 +996,6 @@
   />
 
   <apn carrier="Free"
-      carrier_id = "1958"
       mcc="208"
       mnc="15"
       apn="free"
@@ -1608,7 +1597,6 @@
   />
 
   <apn carrier="Internet"
-      carrier_id = "2401"
       mcc="216"
       mnc="30"
       apn="internet.telekom"
@@ -1619,7 +1607,6 @@
   />
 
   <apn carrier="IMS"
-      carrier_id = "2401"
       mcc="216"
       mnc="30"
       apn="ims"
@@ -1630,7 +1617,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2401"
       mcc="216"
       mnc="30"
       apn="hos"
@@ -1644,7 +1630,6 @@
   />
 
   <apn carrier="MMS"
-      carrier_id = "2401"
       mcc="216"
       mnc="30"
       apn="internet.telekom"
@@ -1741,7 +1726,6 @@
   />
 
   <apn carrier="Internet"
-      carrier_id = "2365"
       mcc="219"
       mnc="01"
       apn="internet.ht.hr"
@@ -1751,7 +1735,6 @@
   />
 
   <apn carrier="IMS"
-      carrier_id = "2365"
       mcc="219"
       mnc="01"
       apn="ims"
@@ -1762,7 +1745,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2365"
       mcc="219"
       mnc="01"
       apn="hos"
@@ -1911,7 +1893,6 @@
   />
 
   <apn carrier="TIM WAP"
-      carrier_id = "33"
       mcc="222"
       mnc="01"
       apn="wap.tim.it"
@@ -1920,7 +1901,6 @@
   />
 
   <apn carrier="TIM IMS"
-      carrier_id = "33"
       mcc="222"
       mnc="01"
       apn="ims"
@@ -1932,7 +1912,6 @@
   />
 
   <apn carrier="TIM MMS"
-      carrier_id = "33"
       mcc="222"
       mnc="01"
       apn="unico.tim.it"
@@ -1944,7 +1923,6 @@
   />
 
   <apn carrier="TIM XCAP"
-      carrier_id = "33"
       mcc="222"
       mnc="01"
       apn="xcap.tim.it"
@@ -2314,7 +2292,6 @@
   />
 
   <apn carrier="Connect Mobile"
-      carrier_id = "1010"
       mcc="226"
       mnc="03"
       apn="broadband"
@@ -2323,7 +2300,6 @@
   />
 
   <apn carrier="web'n'walk"
-      carrier_id = "1010"
       mcc="226"
       mnc="03"
       apn="wnw"
@@ -2334,7 +2310,6 @@
   />
 
   <apn carrier="Telekom MMS"
-      carrier_id = "1010"
       mcc="226"
       mnc="03"
       apn="mms"
@@ -2348,7 +2323,6 @@
   />
 
   <apn carrier="Telekom Romania Mobil"
-      carrier_id = "1010"
       mcc="226"
       mnc="03"
       apn=""
@@ -2373,7 +2347,6 @@
   />
 
   <apn carrier="Connect Mobile"
-      carrier_id = "1010"
       mcc="226"
       mnc="06"
       apn="broadband"
@@ -2382,7 +2355,6 @@
   />
 
   <apn carrier="web'n'walk"
-      carrier_id = "1010"
       mcc="226"
       mnc="06"
       apn="wnw"
@@ -2393,7 +2365,6 @@
   />
 
   <apn carrier="Telekom MMS"
-      carrier_id = "1010"
       mcc="226"
       mnc="06"
       apn="mms"
@@ -2407,7 +2378,6 @@
   />
 
   <apn carrier="Telekom Romania Mobil"
-      carrier_id = "1010"
       mcc="226"
       mnc="06"
       apn=""
@@ -2506,7 +2476,6 @@
   />  
 
   <apn carrier="Internet"
-      carrier_id = "2394"
       mcc="230"
       mnc="01"
       apn="internet.t-mobile.cz"
@@ -2515,7 +2484,6 @@
   />
 
   <apn carrier="T-Mobile IMS"
-      carrier_id = "2394"
       mcc="230"
       mnc="01"
       apn="ims"
@@ -2528,7 +2496,6 @@
   />
 
   <apn carrier="T-Mobile MMS"
-      carrier_id = "2394"
       mcc="230"
       mnc="01"
       apn="mms.t-mobile.cz"
@@ -2542,7 +2509,6 @@
   />
 
   <apn carrier="HOS MMS"
-      carrier_id = "2394"
       mcc="230"
       mnc="01"
       apn="hos"
@@ -2643,7 +2609,6 @@
   />
 
   <apn carrier="Internet"
-      carrier_id = "2385"
       mcc="231"
       mnc="02"
       apn="internet"
@@ -2653,7 +2618,6 @@
   />
 
   <apn carrier="IMS"
-      carrier_id = "2385"
       mcc="231"
       mnc="02"
       apn="ims"
@@ -2665,7 +2629,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2385"
       mcc="231"
       mnc="02"
       apn="hos"
@@ -4410,7 +4373,6 @@
   />
 
   <apn carrier="Elisa Internet"
-      carrier_id = "1475"
       mcc="244"
       mnc="05"
       apn="internet"
@@ -4420,7 +4382,6 @@
   />
 
   <apn carrier="Elisa IMS"
-      carrier_id = "1475"
       mcc="244"
       mnc="05"
       apn="ims"
@@ -4431,7 +4392,6 @@
   />
 
   <apn carrier="Elisa MMS"
-      carrier_id = "1475"
       mcc="244"
       mnc="05"
       apn="mms"
@@ -4444,7 +4404,6 @@
   />
 
   <apn carrier="Elisa Ut"
-      carrier_id = "1475"
       mcc="244"
       mnc="05"
       apn="xcap"
@@ -4558,7 +4517,6 @@
   />
 
   <apn carrier="Telia Internet"
-      carrier_id = "1480"
       mcc="244"
       mnc="91"
       apn="internet"
@@ -4568,7 +4526,6 @@
   />
 
   <apn carrier="Telia IMS"
-      carrier_id = "1480"
       mcc="244"
       mnc="91"
       apn="ims"
@@ -4579,7 +4536,6 @@
   />
 
   <apn carrier="Telia MMS"
-      carrier_id = "1480"
       mcc="244"
       mnc="91"
       apn="mms"
@@ -4592,7 +4548,6 @@
   />
 
   <apn carrier="Telia Ut"
-      carrier_id = "1480"
       mcc="244"
       mnc="91"
       apn="hos"
@@ -5174,7 +5129,6 @@
   />
 
   <apn carrier="Internet"
-      carrier_id = "2367"
       mcc="260"
       mnc="02"
       apn="internet"
@@ -5184,7 +5138,6 @@
   />
 
   <apn carrier="IMS"
-      carrier_id = "2367"
       mcc="260"
       mnc="02"
       apn="ims"
@@ -5196,7 +5149,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2367"
       mcc="260"
       mnc="02"
       apn="hos"
@@ -5212,7 +5164,6 @@
   />
 
   <apn carrier="MMS"
-      carrier_id = "2367"
       mcc="260"
       mnc="02"
       apn="mms"
@@ -6168,7 +6119,6 @@
   />
 
   <apn carrier="Mobilni Internet"
-      carrier_id = "1710"
       mcc="293"
       mnc="41"
       apn="internet"
@@ -6223,7 +6173,6 @@
   />
 
   <apn carrier="Telekom MK Internet"
-      carrier_id = "2396"
       mcc="294"
       mnc="01"
       apn="internet"
@@ -6235,7 +6184,6 @@
   />
 
   <apn carrier="IMS"
-      carrier_id = "2396"
       mcc="294"
       mnc="01"
       apn="ims"
@@ -6248,7 +6196,6 @@
   />
 
   <apn carrier="Telekom MK MMS"
-      carrier_id = "2396"
       mcc="294"
       mnc="01"
       apn="mms"
@@ -6263,7 +6210,6 @@
   />
 
   <apn carrier="HOS"
-      carrier_id = "2396"
       mcc="294"
       mnc="01"
       apn="hos"
@@ -6317,7 +6263,6 @@
   />
 
   <apn carrier="Telekom Internet"
-      carrier_id = "2363"
       mcc="297"
       mnc="02"
       apn="tmcg-4g"
@@ -6329,7 +6274,6 @@
   />
 
   <apn carrier="Telekom MMS"
-      carrier_id = "2363"
       mcc="297"
       mnc="02"
       apn="mms"
