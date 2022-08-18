@@ -865,6 +865,11 @@ PRODUCT_PACKAGES += \
 	android.hardware.secure_element@1.2
 
 
+# Sound Recorder
+PRODUCT_PACKAGES += \
+	QtiSoundRecorder
+
+
 # System helper
 PRODUCT_PACKAGES += \
 	vendor.qti.hardware.systemhelper@1.0
