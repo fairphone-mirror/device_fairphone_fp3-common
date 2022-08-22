@@ -587,6 +587,7 @@ PRODUCT_PACKAGES += \
 	fstab.qcom \
 	init.class_main.sh \
 	init.crda.sh \
+	init.legacy_prop.rc \
 	init.mdm.sh \
 	init.qcom.class_core.sh \
 	init.qcom.coex.sh \
