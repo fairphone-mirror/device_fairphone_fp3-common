@@ -723,7 +723,7 @@ PRODUCT_COPY_FILES += \
 
 # NFC
 PRODUCT_PACKAGES += \
-	NfcNci \
+	NQNfcNci \
 	Tag \
 	com.android.nfc_extras \
 	com.nxp.nfc.nq \
