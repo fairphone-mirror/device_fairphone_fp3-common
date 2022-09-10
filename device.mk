@@ -53,7 +53,6 @@ ifneq (,$(strip $(PRODUCT_FLAVOR)))
 else
   $(error PRODUCT_FLAVOR must be defined)
 endif
-$(warning Build defined as $(BUILD_ID) ($(BUILD_NUMBER)))
 
 
 # Define SPL for boot & vendor
@@ -1024,10 +1023,7 @@ SOONG_CONFIG_qtidisplaycommonsys_displayconfig_enabled := true
 
 
 # Call the proprietary setup
-ifeq ($(FP3_PROPRIETARY_PATH),)
 FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
-$(warning Using default blobs path: $(FP3_PROPRIETARY_PATH).)
-endif
 
 DEVICE_BLOB_VERSION := 4.A.0016.2
 
