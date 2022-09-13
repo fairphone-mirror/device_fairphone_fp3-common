@@ -1066,16 +1066,31 @@
       apn="bornsipmms"
       type="mms"
   />
+
   <apn carrier="Bouygues Telecom"
       mcc="208"
       mnc="20"
       apn="mmsbouygtel.com"
+      spn="Bouygues Telecom"
       mmsc="http://mms.bouyguestelecom.fr/mms/wapenc"
-      type="default,dun,mms,supl"
-      authtype="1"
+      type="default,ia,mms,dun,xcap"
       protocol="IPV6"
-      roaming_protocol="IP"
+      authtype="1"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
   />
+
+  <apn carrier="IMS"
+      mcc="208"
+      mnc="20"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV6"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
+  />
+
   <apn carrier="Virgin mobile"
       mcc="208"
       mnc="23"
