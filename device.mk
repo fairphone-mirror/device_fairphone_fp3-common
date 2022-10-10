@@ -174,7 +174,6 @@ PRODUCT_PACKAGES += \
 	audio.usb.default \
 	libaacwrapper \
 	libaudio-resampler \
-	libautohal \
 	libqcompostprocbundle \
 	libqcomvisualizer \
 	libqcomvoiceprocessing \
