@@ -782,7 +782,7 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 # NFC
 PRODUCT_PACKAGES += \
-	NQNfcNci \
+	NfcNci \
 	Tag \
 	com.android.nfc_extras \
 	com.nxp.nfc.nq \
