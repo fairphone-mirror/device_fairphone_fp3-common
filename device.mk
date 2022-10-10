@@ -1023,6 +1023,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_HOST_PACKAGES += minigzip
 
 
+# Enable zygote critical window.
+PRODUCT_VENDOR_OVERRIDES += \
+	zygote.critical_window.minute=10
+
+
 #soong namespace for qssi vs vendor differentiation
 SOONG_CONFIG_NAMESPACES += qssi_vs_vendor
 SOONG_CONFIG_qssi_vs_vendor += qssi_or_vendor
