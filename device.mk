@@ -744,6 +744,12 @@ PRODUCT_COPY_FILES += \
 	frameworks/av/media/libstagefright/data/media_codecs_google_c2_video.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_c2_video.xml
 
 
+# Disable media transcoding
+PRODUCT_VENDOR_PROPERTIES += \
+	persist.sys.fuse.transcode_user_control=true \
+	persist.sys.fuse.transcode_enabled=false
+
+
 # NFC
 PRODUCT_PACKAGES += \
 	NQNfcNci \
