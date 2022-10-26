@@ -89,4 +89,11 @@
 
     <!-- Boolean indicating if need to show notification emergency dialog at same time -->
     <string name="config_show_notification_emergency_dialog_type" translatable="false">vodafone</string>
+
+     <!-- Do not translate. Template for showing mobile network operator name while WFC is active -->
+     <string-array name="wfcSpnFormats">
+         <item>%s</item>
+         <item>%s WiFi Calling</item>
+     </string-array>
+    <string name="sim_default_name">KARTE "<xliff:g id="slot_id">%1$s</xliff:g>"</string>
 </resources>
