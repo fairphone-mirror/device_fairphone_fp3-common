@@ -978,7 +978,7 @@ endif
 
 # WiFi HAL
 PRODUCT_PACKAGES += \
-	android.hardware.wifi@1.0-service
+	android.hardware.wifi-service
 
 # WLAN DLKM
 PRODUCT_PACKAGES += \
