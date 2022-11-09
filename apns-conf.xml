@@ -3530,22 +3530,62 @@
       mmsport="80"
       type="mms"
   />
-  <apn carrier="Internet"
+
+  <apn carrier="Sky Internet"
       mcc="234"
       mnc="57"
       apn="mobile.sky"
+      spn="SKY"
+      type="default,ia,supl"
       authtype="0"
-      type="default,supl"
+      user_editable="false"
   />
-  <apn carrier="MMS"
+
+  <apn carrier="IMS"
+      mcc="234"
+      mnc="57"
+      apn="ims"
+      type="ims"
+      authtype="0"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
+  />
+
+  <apn carrier="Sky MMS"
       mcc="234"
       mnc="57"
       apn="mms.mobile.sky"
+      spn="Sky"
       mmsc="http://185.110.178.96:38090/was"
       mmsproxy="185.110.178.97"
       mmsport="9028"
       type="mms"
+      authtype="0"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17"
+      user_editable="false"
   />
+
+  <apn carrier="MMS over WiFi"
+      mcc="234"
+      mnc="57"
+      apn="wifi.mms.mobile.sky"
+      type="mms"
+      bearer_bitmask="18"
+      user_visible="false"
+      user_editable="false"
+  />
+
+  <apn carrier="Ut"
+      mcc="234"
+      mnc="57"
+      apn="ut.mobile.sky"
+      type="xcap"
+      bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18"
+      user_visible="false"
+      user_editable="false"
+  />
+
   <apn carrier="3G HSDPA"
       mcc="234"
       mnc="58"
