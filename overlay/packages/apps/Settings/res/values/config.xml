@@ -24,4 +24,7 @@
         Default to true as not all devices support contextual cards.
     -->
     <bool name="config_use_legacy_suggestion">false</bool>
+
+    <!-- Whether memory from app_info_settings is available or not. -->
+    <bool name="config_show_app_info_settings_memory">true</bool>
 </resources>
