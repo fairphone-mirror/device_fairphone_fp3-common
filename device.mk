@@ -101,8 +101,8 @@ PRODUCT_PACKAGES += \
 
 # Dynamic Partition
 # Enable retrofit dynamic partitions for FP3
-PRODUCT_USE_DYNAMIC_PARTITIONS := true
-PRODUCT_RETROFIT_DYNAMIC_PARTITIONS := true
+PRODUCT_USE_DYNAMIC_PARTITIONS := false
+PRODUCT_RETROFIT_DYNAMIC_PARTITIONS := false
 
 # Additional OTA partitions
 ifeq ($(PRODUCT_USE_DYNAMIC_PARTITIONS), true)
