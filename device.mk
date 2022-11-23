@@ -741,13 +741,12 @@ TARGET_USES_MEDIA_EXTENSIONS := true
 #
 # We select non-default xmls in system partition with the properties.
 PRODUCT_SYSTEM_PROPERTIES += \
-	ro.media.xml_variant.codecs=_vendor \
-	ro.media.xml_variant.profiles=_8953_v1
+	ro.media.xml_variant.codecs=_vendor
 
 PRODUCT_COPY_FILES += \
 	$(FP_PATH)/media/media_codecs_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_vendor.xml \
 	$(FP_PATH)/media/media_codecs_vendor_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_vendor_audio.xml \
-	$(FP_PATH)/media/media_profiles_8953_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_8953_v1.xml
+	$(FP_PATH)/media/media_profiles_8953.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml
 
 # media files for GSI - using default paths
 PRODUCT_COPY_FILES += \
