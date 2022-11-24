@@ -121,17 +121,8 @@ AB_OTA_PARTITIONS += \
 	product \
 	system_ext
 
-# Check OTA update status
-PRODUCT_PACKAGES += check_dynamic_partitions
-
 # Ramdisk fstab file
 PRODUCT_PACKAGES += fstab_ramdisk.qcom
-
-AB_OTA_POSTINSTALL_CONFIG += \
-	RUN_POSTINSTALL_product=true \
-	POSTINSTALL_PATH_product=bin/check_dynamic_partitions \
-	FILESYSTEM_TYPE_product=ext4 \
-	POSTINSTALL_OPTIONAL_product=false
 
 endif
 
@@ -1088,7 +1079,7 @@ SOONG_CONFIG_qtidisplaycommonsys_displayconfig_enabled := true
 # Call the proprietary setup
 FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
 
-DEVICE_BLOB_VERSION := 4.A.0017.2
+DEVICE_BLOB_VERSION := 4.A.0019.1
 
 GET_BLOBS_CMD = vendor/fairphone/tools/bin/get_blobs.py --device FP3 --build-id $(DEVICE_BLOB_VERSION) --blobs-dir $(FP3_PROPRIETARY_PATH)
 
