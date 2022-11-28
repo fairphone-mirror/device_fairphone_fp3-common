@@ -631,13 +631,10 @@ PRODUCT_PACKAGES += \
 	init.legacy_prop.rc \
 	init.mdm.sh \
 	init.qcom.class_core.sh \
-	init.qcom.coex.sh \
 	init.qcom.early_boot.sh \
-	init.qcom.efs.sync.sh \
 	init.qcom.factory.rc \
 	init.qcom.post_boot.sh \
 	init.qcom.rc \
-	init.qcom.sdio.sh \
 	init.qcom.sensors.sh \
 	init.qcom.sh \
 	init.qcom.usb.rc \
@@ -645,37 +642,14 @@ PRODUCT_PACKAGES += \
 	init.recovery.qcom.rc \
 	init.target.rc \
 	init.veth_ipa_config.sh \
-	qca6234-service.sh \
 	ueventd.qcom.rc \
 	vold.fstab
 
 #intialise PRODUCT_PACKAGES_DEBUG list for debug modules
-PRODUCT_PACKAGES_DEBUG += init.qcom.testscripts.sh
-
 #Add init.qcom.test.rc to PRODUCT_PACKAGES_DEBUG list
-PRODUCT_PACKAGES_DEBUG += init.qcom.test.rc
-PRODUCT_PACKAGES_DEBUG += init.qcom.debug.sh
-
-ifneq ($(strip $(TARGET_BUILD_VARIANT)),user)
-PRODUCT_COPY_FILES += \
-	$(FP_PATH)/rootdir/etc/init.qcom.testscripts.sh:$(TARGET_COPY_OUT_PRODUCT)/etc/init.qcom.testscripts.sh
-endif
-
 PRODUCT_PACKAGES_DEBUG += \
-	init.qcom.debug.sh \
-	init.qcom.debug-sdm660.sh \
-	init.qcom.debug-sdm710.sh \
-	init.qti.debug-msmnile-apps.sh \
-	init.qti.debug-msmnile-modem.sh \
-	init.qti.debug-msmnile-slpi.sh \
-	init.qti.debug-talos.sh \
-	init.qti.debug-msmnile.sh \
-	init.qti.debug-kona.sh \
-	init.qti.debug-lito.sh \
-	init.qti.debug-trinket.sh \
-	init.qti.debug-atoll.sh \
-	init.qti.debug-lagoon.sh \
-	init.qti.debug-bengal.sh
+	init.qcom.test.rc \
+	init.qcom.debug.sh
 
 
 # IP and iptables
