@@ -1029,26 +1029,6 @@ PRODUCT_VENDOR_OVERRIDES += \
 	zygote.critical_window.minute=10
 
 
-#soong namespace for qssi vs vendor differentiation
-SOONG_CONFIG_NAMESPACES += qssi_vs_vendor
-SOONG_CONFIG_qssi_vs_vendor += qssi_or_vendor
-SOONG_CONFIG_qssi_vs_vendor_qssi_or_vendor := vendor
-
-SOONG_CONFIG_NAMESPACES += aosp_vs_qva
-SOONG_CONFIG_aosp_vs_qva += aosp_or_qva
-ifeq ($(TARGET_FWK_SUPPORTS_FULL_VALUEADDS),true)
-SOONG_CONFIG_aosp_vs_qva_aosp_or_qva := qva
-else
-SOONG_CONFIG_aosp_vs_qva_aosp_or_qva := aosp
-endif
-
-SOONG_CONFIG_NAMESPACES += qtidisplaycommonsys
-# Soong Keys
-SOONG_CONFIG_qtidisplaycommonsys := displayconfig_enabled
-# Soong Values
-SOONG_CONFIG_qtidisplaycommonsys_displayconfig_enabled := true
-
-
 # Call the proprietary setup
 FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
 
