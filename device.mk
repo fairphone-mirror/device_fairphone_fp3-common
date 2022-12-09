@@ -752,7 +752,6 @@ PRODUCT_PACKAGES += \
 	com.nxp.nfc.nq \
 	com.nxp.nfc.nq.xml \
 	libnqnfc-nci \
-	libnqnfc_nci_jni \
 	nfc_nci.nqx.default.hw \
 	vendor.nxp.hardware.nfc@2.0-service
 
