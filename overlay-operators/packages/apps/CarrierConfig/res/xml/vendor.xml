@@ -124,6 +124,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- Config to set threshold bandwidth to show 4G+ for all operators -->
         <int name="lte_plus_threshold_bandwidth_khz_int" value="0"/>
+
+        <!-- Config to show Operator name in status bar for all operators -->
+        <boolean name="show_operator_name_in_statusbar_bool" value="true"/>
     </carrier_config>
 
     <carrier_config mcc="001" mnc="01">
