@@ -1019,6 +1019,9 @@ PRODUCT_PACKAGES += \
 	WifiOverlay \
 	TetheringConfigOverlay
 
+# Configure legacy Qualcomm wpa_supplicant_8_lib path for CFI
+PRODUCT_CFI_INCLUDE_PATHS += \
+	hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
 
 # Zlib
 PRODUCT_HOST_PACKAGES += minigzip
