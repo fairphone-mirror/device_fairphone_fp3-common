@@ -104,6 +104,13 @@
     <integer name="config_keyChordPowerVolumeUp">0</integer>
 
 
+    <!-- Lock screen Clock -->
+
+    <!-- Name of the font family to use in the default lockscreen clock -->
+    <!-- Make is undefined so that system default font family is used -->
+    <string name="config_clockFontFamily" translatable="false"></string>
+
+
     <!-- NTP Server -->
 
     <!-- Remote server that can provide NTP responses. -->
