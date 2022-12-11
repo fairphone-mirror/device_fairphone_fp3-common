@@ -111,6 +111,13 @@
     <string name="config_clockFontFamily" translatable="false"></string>
 
 
+    <!-- Notification -->
+
+    <!-- Whether to show a notification informing users about notification permission settings
+         upon upgrade to T from a pre-T version -->
+    <bool name="config_notificationReviewPermissions">true</bool>
+
+
     <!-- NTP Server -->
 
     <!-- Remote server that can provide NTP responses. -->
