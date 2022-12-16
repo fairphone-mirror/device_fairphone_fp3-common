@@ -1003,7 +1003,6 @@
       type="default,ia,supl,mms"
       protocol="IPV4V6"
       authtype="0"
-      mtu="600"
   />
 
   <apn carrier="IMS"
