@@ -202,7 +202,6 @@
       type="default,dun"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mvno_type="gid"
       mvno_match_data="BAE0000000000000"
       profile_id="0"
@@ -231,7 +230,6 @@
       type="fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mvno_type="gid"
       mvno_match_data="BAE0000000000000"
       profile_id="3"
@@ -274,7 +272,6 @@
       type="ims,ia"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mvno_type="gid"
       mvno_match_data="BAE0000000000000"
       profile_id="2"
@@ -305,7 +302,6 @@
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mvno_type="gid"
       mvno_match_data="BAE0000000000000"
       profile_id="4"
@@ -2428,7 +2424,6 @@
       port="8799"
       type="wap"
       user_editable="0"
-      bearer="2"
       bearer_bitmask="1"
   />
   <apn carrier="Orange Internet"
@@ -7059,7 +7054,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Bluewire IMS"
       mcc="310"
@@ -7070,7 +7064,6 @@
       mvno_match_data="bluewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Bluewire IMS"
       mcc="310"
@@ -7081,7 +7074,6 @@
       mvno_match_data="bluewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Bluewire FOTA"
       mcc="310"
@@ -7092,7 +7084,6 @@
       mvno_match_data="bluewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Bluewire FOTA"
       mcc="310"
@@ -7103,7 +7094,6 @@
       mvno_match_data="bluewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Bluewire"
       mcc="310"
@@ -7117,7 +7107,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Bluewire"
       mcc="310"
@@ -7131,7 +7120,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="flatwire"
       mcc="310"
@@ -7146,7 +7134,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Flatwire IMS"
       mcc="310"
@@ -7157,7 +7144,6 @@
       mvno_match_data="flatwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Flatwire IMS"
       mcc="310"
@@ -7168,7 +7154,6 @@
       mvno_match_data="flatwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Flatwire FOTA"
       mcc="310"
@@ -7179,7 +7164,6 @@
       mvno_match_data="flatwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Flatwire FOTA"
       mcc="310"
@@ -7190,7 +7174,6 @@
       mvno_match_data="flatwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Flatwire"
       mcc="310"
@@ -7204,7 +7187,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Flatwire"
       mcc="310"
@@ -7218,7 +7200,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="mobipcs"
       mcc="310"
@@ -7233,7 +7214,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Mobipcs IMS"
       mcc="310"
@@ -7244,7 +7224,6 @@
       mvno_match_data="mobipcs"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mobipcs IMS"
       mcc="310"
@@ -7255,7 +7234,6 @@
       mvno_match_data="mobipcs"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mobipcs FOTA"
       mcc="310"
@@ -7266,7 +7244,6 @@
       mvno_match_data="mobipcs"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mobipcs FOTA"
       mcc="310"
@@ -7277,7 +7254,6 @@
       mvno_match_data="mobipcs"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mobipcs"
       mcc="310"
@@ -7291,7 +7267,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mobipcs"
       mcc="310"
@@ -7305,7 +7280,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="mobilenation"
       mcc="310"
@@ -7320,7 +7294,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Mobilenation IMS"
       mcc="310"
@@ -7331,7 +7304,6 @@
       mvno_match_data="mobilenation"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mobilenation IMS"
       mcc="310"
@@ -7342,7 +7314,6 @@
       mvno_match_data="mobilenation"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mobilenation FOTA"
       mcc="310"
@@ -7353,7 +7324,6 @@
       mvno_match_data="mobilenation"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mobilenation FOTA"
       mcc="310"
@@ -7364,7 +7334,6 @@
       mvno_match_data="mobilenation"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mobilenation"
       mcc="310"
@@ -7378,7 +7347,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mobilenation"
       mcc="310"
@@ -7392,7 +7360,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="mohave"
       mcc="310"
@@ -7407,7 +7374,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Mohave IMS"
       mcc="310"
@@ -7418,7 +7384,6 @@
       mvno_match_data="mohave"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mohave IMS"
       mcc="310"
@@ -7429,7 +7394,6 @@
       mvno_match_data="mohave"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mohave FOTA"
       mcc="310"
@@ -7440,7 +7404,6 @@
       mvno_match_data="mohave"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mohave FOTA"
       mcc="310"
@@ -7451,7 +7414,6 @@
       mvno_match_data="mohave"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mohave"
       mcc="310"
@@ -7465,7 +7427,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mohave"
       mcc="310"
@@ -7479,7 +7440,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="peopleswire"
       mcc="310"
@@ -7494,7 +7454,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Peopleswire IMS"
       mcc="310"
@@ -7505,7 +7464,6 @@
       mvno_match_data="Peopleswire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Peopleswire IMS"
       mcc="310"
@@ -7516,7 +7474,6 @@
       mvno_match_data="Peopleswire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="peopleswire FOTA"
       mcc="310"
@@ -7527,7 +7484,6 @@
       mvno_match_data="peopleswire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="peopleswire FOTA"
       mcc="310"
@@ -7538,7 +7494,6 @@
       mvno_match_data="peopleswire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Peopleswire"
       mcc="310"
@@ -7552,7 +7507,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Peopleswire"
       mcc="310"
@@ -7566,7 +7520,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="revol"
       mcc="310"
@@ -7581,7 +7534,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Revol IMS"
       mcc="310"
@@ -7592,7 +7544,6 @@
       mvno_match_data="revol"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Revol IMS"
       mcc="310"
@@ -7603,7 +7554,6 @@
       mvno_match_data="revol"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Revol FOTA"
       mcc="310"
@@ -7614,7 +7564,6 @@
       mvno_match_data="revol"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Revol FOTA"
       mcc="310"
@@ -7625,7 +7574,6 @@
       mvno_match_data="revol"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Revol"
       mcc="310"
@@ -7639,7 +7587,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Revol"
       mcc="310"
@@ -7653,7 +7600,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Commnet"
       mcc="310"
@@ -7668,7 +7614,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="distribution"
       mcc="310"
@@ -7683,7 +7628,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Distribution IMS"
       mcc="310"
@@ -7694,7 +7638,6 @@
       mvno_match_data="distribution"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Distribution IMS"
       mcc="310"
@@ -7705,7 +7648,6 @@
       mvno_match_data="distribution"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Distribution FOTA"
       mcc="310"
@@ -7716,7 +7658,6 @@
       mvno_match_data="distribution"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Distribution FOTA"
       mcc="310"
@@ -7727,7 +7668,6 @@
       mvno_match_data="distribution"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Distribution"
       mcc="310"
@@ -7741,7 +7681,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Distribution"
       mcc="310"
@@ -7755,7 +7694,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7765,7 +7703,6 @@
       type="default,mms,supl,fota,ims,cbs"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="4"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7775,7 +7712,6 @@
       type="default,mms,supl,fota,ims,cbs,dun"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="4"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7785,7 +7721,6 @@
       type="default,mms,supl,fota,ims,cbs"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="5"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7795,7 +7730,6 @@
       type="default,mms,supl,fota,ims,cbs,dun"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="5"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7805,7 +7739,6 @@
       type="default,mms,supl,fota,ims,cbs"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7815,7 +7748,6 @@
       type="default,mms,supl,fota,ims,cbs,dun"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7825,7 +7757,6 @@
       type="default,mms,supl,fota,ims,cbs"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="7"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7835,7 +7766,6 @@
       type="default,mms,supl,fota,ims,cbs,dun"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="7"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7845,7 +7775,6 @@
       type="default,mms,supl,fota,ims,cbs"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="8"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7855,7 +7784,6 @@
       type="default,mms,supl,fota,ims,cbs,dun"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="8"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7865,7 +7793,6 @@
       type="default,mms,supl,fota,ims,cbs"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="12"
   />
   <apn carrier="Verizon"
       mcc="310"
@@ -7875,7 +7802,6 @@
       type="default,mms,supl,fota,ims,cbs,dun"
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
-      bearer="12"
   />
   <apn carrier="Verizon Internet"
       mcc="310"
@@ -7884,7 +7810,6 @@
       type="default,dun"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="0"
       modem_cognitive="true"
       max_conns="1023"
@@ -7897,7 +7822,6 @@
       type="default,dun"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="0"
       modem_cognitive="true"
       max_conns="1023"
@@ -7910,7 +7834,6 @@
       type="fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="3"
       modem_cognitive="true"
       max_conns="1023"
@@ -7923,7 +7846,6 @@
       type="fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="3"
       modem_cognitive="true"
       max_conns="1023"
@@ -7936,7 +7858,6 @@
       type="ims"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="2"
       modem_cognitive="true"
       max_conns="1023"
@@ -7949,7 +7870,6 @@
       type="ims,ia"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="2"
       modem_cognitive="true"
       max_conns="1023"
@@ -7963,7 +7883,6 @@
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="4"
       modem_cognitive="true"
       max_conns="1023"
@@ -7977,7 +7896,6 @@
       mmsc="http://mms.vtext.com/servlets/mms"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="4"
       modem_cognitive="true"
       max_conns="1023"
@@ -8092,7 +8010,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Itewire IMS"
       mcc="310"
@@ -8103,7 +8020,6 @@
       mvno_match_data="itewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Itewire IMS"
       mcc="310"
@@ -8114,7 +8030,6 @@
       mvno_match_data="itewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Itewire FOTA"
       mcc="310"
@@ -8125,7 +8040,6 @@
       mvno_match_data="itewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Itewire FOTA"
       mcc="310"
@@ -8136,7 +8050,6 @@
       mvno_match_data="itewire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Itewire"
       mcc="310"
@@ -8150,7 +8063,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Itewire"
       mcc="310"
@@ -8164,7 +8076,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="etex"
       mcc="310"
@@ -8179,7 +8090,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Etex IMS"
       mcc="310"
@@ -8190,7 +8100,6 @@
       mvno_match_data="etex"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Etex IMS"
       mcc="310"
@@ -8201,7 +8110,6 @@
       mvno_match_data="etex"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Etex FOTA"
       mcc="310"
@@ -8212,7 +8120,6 @@
       mvno_match_data="etex"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Etex FOTA"
       mcc="310"
@@ -8223,7 +8130,6 @@
       mvno_match_data="etex"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Etex"
       mcc="310"
@@ -8237,7 +8143,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Etex"
       mcc="310"
@@ -8251,7 +8156,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="mta"
       mcc="310"
@@ -8266,7 +8170,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Mta IMS"
       mcc="310"
@@ -8277,7 +8180,6 @@
       mvno_match_data="mta"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mta IMS"
       mcc="310"
@@ -8288,7 +8190,6 @@
       mvno_match_data="mta"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mta FOTA"
       mcc="310"
@@ -8299,7 +8200,6 @@
       mvno_match_data="mta"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mta FOTA"
       mcc="310"
@@ -8310,7 +8210,6 @@
       mvno_match_data="mta"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Mta"
       mcc="310"
@@ -8324,7 +8223,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Mta"
       mcc="310"
@@ -8338,7 +8236,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="alaskacomm"
       mcc="310"
@@ -8353,7 +8250,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Alaskacomm IMS"
       mcc="310"
@@ -8364,7 +8260,6 @@
       mvno_match_data="alaskacomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Alaskacomm IMS"
       mcc="310"
@@ -8375,7 +8270,6 @@
       mvno_match_data="alaskacomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Alaskacomm FOTA"
       mcc="310"
@@ -8386,7 +8280,6 @@
       mvno_match_data="alaskacomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Alaskacomm FOTA"
       mcc="310"
@@ -8397,7 +8290,6 @@
       mvno_match_data="alaskacomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Alaskacomm"
       mcc="310"
@@ -8411,7 +8303,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Alaskacomm"
       mcc="310"
@@ -8424,7 +8315,6 @@
       mvno_match_data="alaskacomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="U.S.Cellular"
       mcc="310"
@@ -8534,7 +8424,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Carolina IMS"
       mcc="310"
@@ -8545,7 +8434,6 @@
       mvno_match_data="carolinawest"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Carolina IMS"
       mcc="310"
@@ -8556,7 +8444,6 @@
       mvno_match_data="carolinawest"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Carolina FOTA"
       mcc="310"
@@ -8567,7 +8454,6 @@
       mvno_match_data="carolinawest"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Carolina FOTA"
       mcc="310"
@@ -8578,7 +8464,6 @@
       mvno_match_data="carolinawest"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Carolina west"
       mcc="310"
@@ -8592,7 +8477,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Carolina west"
       mcc="310"
@@ -8606,7 +8490,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Cricket"
       mcc="310"
@@ -9219,7 +9102,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Alltel2 IMS"
       mcc="310"
@@ -9230,7 +9112,6 @@
       mvno_match_data="alltel2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Alltel2 IMS"
       mcc="310"
@@ -9241,7 +9122,6 @@
       mvno_match_data="alltel2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Alltel2 FOTA"
       mcc="310"
@@ -9252,7 +9132,6 @@
       mvno_match_data="alltel2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Alltel2 FOTA"
       mcc="310"
@@ -9263,7 +9142,6 @@
       mvno_match_data="alltel2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Alltel2"
       mcc="310"
@@ -9277,7 +9155,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Alltel2"
       mcc="310"
@@ -9291,7 +9168,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="pioneer"
       mcc="310"
@@ -9306,7 +9182,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Pioneer IMS"
       mcc="310"
@@ -9317,7 +9192,6 @@
       mvno_match_data="pioneer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Pioneer IMS"
       mcc="310"
@@ -9328,7 +9202,6 @@
       mvno_match_data="pioneer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Pioneer FOTA"
       mcc="310"
@@ -9339,7 +9212,6 @@
       mvno_match_data="pioneer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Pioneer FOTA"
       mcc="310"
@@ -9350,7 +9222,6 @@
       mvno_match_data="pioneer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Pioneer"
       mcc="310"
@@ -9364,7 +9235,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Pioneer"
       mcc="310"
@@ -9378,7 +9248,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Cingular 380 ATT"
       mcc="310"
@@ -9552,7 +9421,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Gci IMS"
       mcc="310"
@@ -9563,7 +9431,6 @@
       mvno_match_data="gci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Gci IMS"
       mcc="310"
@@ -9574,7 +9441,6 @@
       mvno_match_data="gci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Gci FOTA"
       mcc="310"
@@ -9585,7 +9451,6 @@
       mvno_match_data="gci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Gci FOTA"
       mcc="310"
@@ -9596,7 +9461,6 @@
       mvno_match_data="gci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Gci"
       mcc="310"
@@ -9610,7 +9474,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Gci"
       mcc="310"
@@ -9624,7 +9487,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Viaero Connect"
       mcc="310"
@@ -9663,7 +9525,6 @@
       mnc="470"
       apn="admin.4g.ntelos.com"
       type="admin,fota,ota"
-      bearer="13"
       mmsc="http://mms.ntelospcs.net"
       server="*"
       protocol="IPV4V6"
@@ -9673,7 +9534,6 @@
       mnc="470"
       apn="admin.4g.ntelos.com"
       type="admin,fota,ota"
-      bearer="14"
       mmsc="http://mms.ntelospcs.net"
       server="*"
       protocol="IPV4V6"
@@ -9692,7 +9552,6 @@
       mnc="470"
       apn="tethering.4g.ntelos.com"
       type="dun,pam"
-      bearer="13"
       mmsc="http://mms.ntelospcs.net"
       server="*"
       protocol="IPV4V6"
@@ -9702,7 +9561,6 @@
       mnc="470"
       apn="tethering.4g.ntelos.com"
       type="dun,pam"
-      bearer="14"
       mmsc="http://mms.ntelospcs.net"
       server="*"
       protocol="IPV4V6"
@@ -9720,7 +9578,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="DataConnect"
       mcc="310"
@@ -9918,7 +9775,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Inland IMS"
       mcc="310"
@@ -9929,7 +9785,6 @@
       mvno_match_data="inland"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Inland IMS"
       mcc="310"
@@ -9940,7 +9795,6 @@
       mvno_match_data="inland"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Inland FOTA"
       mcc="310"
@@ -9951,7 +9805,6 @@
       mvno_match_data="inland"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Inland FOTA"
       mcc="310"
@@ -9962,7 +9815,6 @@
       mvno_match_data="inland"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Inland"
       mcc="310"
@@ -9976,7 +9828,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Inland"
       mcc="310"
@@ -9990,7 +9841,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="CellularOne MMS"
       mcc="310"
@@ -10048,7 +9898,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Cellcom IMS"
       mcc="310"
@@ -10059,7 +9908,6 @@
       mvno_match_data="cellcom"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Cellcom IMS"
       mcc="310"
@@ -10070,7 +9918,6 @@
       mvno_match_data="cellcom"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Cellcom FOTA"
       mcc="310"
@@ -10081,7 +9928,6 @@
       mvno_match_data="cellcom"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Cellcom FOTA"
       mcc="310"
@@ -10092,7 +9938,6 @@
       mvno_match_data="cellcom"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Cellcom"
       mcc="310"
@@ -10106,7 +9951,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Cellcom"
       mcc="310"
@@ -10120,7 +9964,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="EpicINT"
       mcc="310"
@@ -10234,7 +10077,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Appalachian IMS"
       mcc="310"
@@ -10245,7 +10087,6 @@
       mvno_match_data="appalachian"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Appalachian IMS"
       mcc="310"
@@ -10256,7 +10097,6 @@
       mvno_match_data="appalachian"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Appalachian FOTA"
       mcc="310"
@@ -10267,7 +10107,6 @@
       mvno_match_data="appalachian"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Appalachian FOTA"
       mcc="310"
@@ -10278,7 +10117,6 @@
       mvno_match_data="appalachian"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Appalachian"
       mcc="310"
@@ -10292,7 +10130,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Appalachian"
       mcc="310"
@@ -10306,7 +10143,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Web 2"
       mcc="310"
@@ -10387,7 +10223,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Nepa IMS"
       mcc="310"
@@ -10398,7 +10233,6 @@
       mvno_match_data="nepa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nepa IMS"
       mcc="310"
@@ -10409,7 +10243,6 @@
       mvno_match_data="nepa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Nepa FOTA"
       mcc="310"
@@ -10420,7 +10253,6 @@
       mvno_match_data="nepa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nepa FOTA"
       mcc="310"
@@ -10431,7 +10263,6 @@
       mvno_match_data="nepa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Nepa"
       mcc="310"
@@ -10445,7 +10276,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nepa"
       mcc="310"
@@ -10459,7 +10289,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Internet"
       mcc="310"
@@ -10513,7 +10342,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Midrivers IMS"
       mcc="310"
@@ -10524,7 +10352,6 @@
       mvno_match_data="midrivers"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Midrivers IMS"
       mcc="310"
@@ -10535,7 +10362,6 @@
       mvno_match_data="midrivers"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Midrivers FOTA"
       mcc="310"
@@ -10546,7 +10372,6 @@
       mvno_match_data="midrivers"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Midrivers FOTA"
       mcc="310"
@@ -10557,7 +10382,6 @@
       mvno_match_data="midrivers"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Midrivers"
       mcc="310"
@@ -10571,7 +10395,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Midrivers"
       mcc="310"
@@ -10585,7 +10408,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="WOW_WAP"
       mcc="310"
@@ -10609,7 +10431,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Jamesvalley IMS"
       mcc="310"
@@ -10620,7 +10441,6 @@
       mvno_match_data="jamesvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Jamesvalley IMS"
       mcc="310"
@@ -10631,7 +10451,6 @@
       mvno_match_data="jamesvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Jamesvalley FOTA"
       mcc="310"
@@ -10642,7 +10461,6 @@
       mvno_match_data="jamesvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Jamesvalley FOTA"
       mcc="310"
@@ -10653,7 +10471,6 @@
       mvno_match_data="jamesvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Jamesvalley"
       mcc="310"
@@ -10667,7 +10484,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Jamesvalley"
       mcc="310"
@@ -10681,7 +10497,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="coppervalley"
       mcc="310"
@@ -10696,7 +10511,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Coppervalley IMS"
       mcc="310"
@@ -10707,7 +10521,6 @@
       mvno_match_data="coppervalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Coppervalley IMS"
       mcc="310"
@@ -10718,7 +10531,6 @@
       mvno_match_data="coppervalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Coppervalley FOTA"
       mcc="310"
@@ -10729,7 +10541,6 @@
       mvno_match_data="coppervalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Coppervalley FOTA"
       mcc="310"
@@ -10740,7 +10551,6 @@
       mvno_match_data="coppervalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Copper Valley"
       mcc="310"
@@ -10754,7 +10564,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Copper Valley"
       mcc="310"
@@ -10768,7 +10577,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="ATT Nextgenphone"
       mcc="310"
@@ -10802,7 +10610,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Nntcwire IMS"
       mcc="310"
@@ -10813,7 +10620,6 @@
       mvno_match_data="nntcwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nntcwire IMS"
       mcc="310"
@@ -10824,7 +10630,6 @@
       mvno_match_data="nntcwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Nntcwire FOTA"
       mcc="310"
@@ -10835,7 +10640,6 @@
       mvno_match_data="nntcwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nntcwire FOTA"
       mcc="310"
@@ -10846,7 +10650,6 @@
       mvno_match_data="nntcwire"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Nntcwire"
       mcc="310"
@@ -10860,7 +10663,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nntcwire"
       mcc="310"
@@ -10874,7 +10676,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="silverstar"
       mcc="310"
@@ -10889,7 +10690,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Silverstar IMS"
       mcc="310"
@@ -10900,7 +10700,6 @@
       mvno_match_data="silverstar"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Silverstar IMS"
       mcc="310"
@@ -10911,7 +10710,6 @@
       mvno_match_data="silverstar"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Silverstar FOTA"
       mcc="310"
@@ -10922,7 +10720,6 @@
       mvno_match_data="silverstar"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Silverstar FOTA"
       mcc="310"
@@ -10933,7 +10730,6 @@
       mvno_match_data="silverstar"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Silverstar"
       mcc="310"
@@ -10947,7 +10743,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Silverstar"
       mcc="310"
@@ -10961,7 +10756,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="snakeriver"
       mcc="310"
@@ -10976,7 +10770,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Snakeriver IMS"
       mcc="310"
@@ -10987,7 +10780,6 @@
       mvno_match_data="snakeriver"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Snakeriver IMS"
       mcc="310"
@@ -10998,7 +10790,6 @@
       mvno_match_data="snakeriver"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Snakeriver FOTA"
       mcc="310"
@@ -11009,7 +10800,6 @@
       mvno_match_data="snakeriver"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Snakeriver FOTA"
       mcc="310"
@@ -11020,7 +10810,6 @@
       mvno_match_data="snakeriver"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Snakeriver"
       mcc="310"
@@ -11034,7 +10823,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Snakeriver"
       mcc="310"
@@ -11048,7 +10836,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="southcentral"
       mcc="310"
@@ -11063,7 +10850,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Southcentral IMS"
       mcc="310"
@@ -11074,7 +10860,6 @@
       mvno_match_data="southcentral"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Southcentral IMS"
       mcc="310"
@@ -11085,7 +10870,6 @@
       mvno_match_data="southcentral"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Southcentral FOTA"
       mcc="310"
@@ -11096,7 +10880,6 @@
       mvno_match_data="southcentral"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Southcentral FOTA"
       mcc="310"
@@ -11107,7 +10890,6 @@
       mvno_match_data="southcentral"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Southcentral"
       mcc="310"
@@ -11121,7 +10903,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Southcentral"
       mcc="310"
@@ -11135,7 +10916,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="strata"
       mcc="310"
@@ -11150,7 +10930,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Strata IMS"
       mcc="310"
@@ -11161,7 +10940,6 @@
       mvno_match_data="strata"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Strata IMS"
       mcc="310"
@@ -11172,7 +10950,6 @@
       mvno_match_data="strata"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Strata FOTA"
       mcc="310"
@@ -11183,7 +10960,6 @@
       mvno_match_data="strata"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Strata FOTA"
       mcc="310"
@@ -11194,7 +10970,6 @@
       mvno_match_data="strata"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="strata"
       mcc="310"
@@ -11208,7 +10983,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="strata"
       mcc="310"
@@ -11222,7 +10996,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="syringa"
       mcc="310"
@@ -11237,7 +11010,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Syringa IMS"
       mcc="310"
@@ -11248,7 +11020,6 @@
       mvno_match_data="syringa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Syringa IMS"
       mcc="310"
@@ -11259,7 +11030,6 @@
       mvno_match_data="syringa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Syringa FOTA"
       mcc="310"
@@ -11270,7 +11040,6 @@
       mvno_match_data="syringa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Syringa FOTA"
       mcc="310"
@@ -11281,7 +11050,6 @@
       mvno_match_data="syringa"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Syringa"
       mcc="310"
@@ -11295,7 +11063,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Syringa"
       mcc="310"
@@ -11309,7 +11076,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
 
   <apn carrier="thumbcellular"
@@ -11325,7 +11091,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Thumb IMS"
       mcc="311"
@@ -11336,7 +11101,6 @@
       mvno_match_data="thumbcellular"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Thumb IMS"
       mcc="311"
@@ -11347,7 +11111,6 @@
       mvno_match_data="thumbcellular"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Thumb FOTA"
       mcc="311"
@@ -11358,7 +11121,6 @@
       mvno_match_data="thumbcellular"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Thumb FOTA"
       mcc="311"
@@ -11369,7 +11131,6 @@
       mvno_match_data="thumbcellular"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Thumbcellular"
       mcc="311"
@@ -11383,7 +11144,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Thumbcellular"
       mcc="311"
@@ -11397,7 +11157,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="elementmobile"
       mcc="311"
@@ -11412,7 +11171,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Elementmobile IMS"
       mcc="311"
@@ -11423,7 +11181,6 @@
       mvno_match_data="elementmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Elementmobile IMS"
       mcc="311"
@@ -11434,7 +11191,6 @@
       mvno_match_data="elementmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Elementmobile FOTA"
       mcc="311"
@@ -11445,7 +11201,6 @@
       mvno_match_data="elementmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Elementmobile FOTA"
       mcc="311"
@@ -11456,7 +11211,6 @@
       mvno_match_data="elementmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Elementmobile"
       mcc="311"
@@ -11470,7 +11224,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Elementmobile"
       mcc="311"
@@ -11484,7 +11237,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="PINE WAP"
      mcc="311"
@@ -11517,7 +11269,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Sprocket IMS"
       mcc="311"
@@ -11528,7 +11279,6 @@
       mvno_match_data="sprocket"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Sprocket IMS"
       mcc="311"
@@ -11539,7 +11289,6 @@
       mvno_match_data="sprocket"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Sprocket FOTA"
       mcc="311"
@@ -11550,7 +11299,6 @@
       mvno_match_data="sprocket"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Sprocket FOTA"
       mcc="311"
@@ -11561,7 +11309,6 @@
       mvno_match_data="sprocket"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Sprocket"
       mcc="311"
@@ -11575,7 +11322,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Sprocket"
       mcc="311"
@@ -11589,7 +11335,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="ATT Nextgenphone"
       mcc="311"
@@ -11644,7 +11389,6 @@
       protocol="IPV4V6"
       authtype="3"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11655,7 +11399,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11666,7 +11409,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11677,7 +11419,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11688,7 +11429,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="U.S. Cellular"
       mcc="311"
@@ -11698,18 +11438,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
-      mtu="1422"
-  />
-  <apn carrier="U.S. Cellular"
-      mcc="311"
-      mnc="220"
-      mmsc="http://mmsc1.uscc.net/mmsc/MMS"
-      type="default,mms,dun,hipri,fota"
-      authtype="3"
-      protocol="IPV4V6"
-      roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11720,7 +11448,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11731,7 +11458,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11742,7 +11468,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11753,7 +11478,16 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
+      mtu="1422"
+  />
+  <apn carrier="U.S. Cellular"
+      mcc="311"
+      mnc="220"
+      mmsc="http://mmsc1.uscc.net/mmsc/MMS"
+      type="default,mms,dun,hipri,fota"
+      authtype="3"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11764,7 +11498,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11775,7 +11508,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11786,7 +11518,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11797,7 +11528,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11808,7 +11538,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11819,7 +11548,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11830,7 +11558,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11841,7 +11568,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11852,7 +11578,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11863,7 +11588,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11874,7 +11598,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11885,7 +11608,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11896,7 +11618,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11907,7 +11628,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11918,7 +11638,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11929,7 +11648,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11940,7 +11658,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11951,7 +11668,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11962,7 +11678,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11973,7 +11688,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11984,7 +11698,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -11995,7 +11708,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12006,7 +11718,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12017,7 +11728,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12028,7 +11738,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12039,7 +11748,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12050,7 +11758,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12061,7 +11768,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12072,7 +11778,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12083,7 +11788,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12094,7 +11798,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12105,7 +11808,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12116,7 +11818,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12127,7 +11828,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12138,7 +11838,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12149,7 +11848,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12160,7 +11858,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12171,7 +11868,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12183,7 +11879,6 @@
       carrier_enabled="true"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12195,7 +11890,6 @@
       carrier_enabled="true"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12206,7 +11900,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12217,7 +11910,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12228,7 +11920,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12239,7 +11930,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12250,7 +11940,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12261,7 +11950,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12272,7 +11960,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12283,7 +11970,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12294,7 +11980,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12305,7 +11990,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12316,7 +12000,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12327,7 +12010,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12338,7 +12020,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12349,7 +12030,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12360,7 +12040,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12371,7 +12050,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12382,7 +12060,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12393,7 +12070,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12404,7 +12080,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12415,7 +12090,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12426,7 +12100,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12437,7 +12110,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12448,7 +12120,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12459,7 +12130,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12470,7 +12140,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12481,7 +12150,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12492,7 +12160,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12503,7 +12170,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12514,7 +12180,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12525,7 +12190,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12536,7 +12200,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -12547,7 +12210,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="CSpire ota"
@@ -12559,7 +12221,6 @@
       mmsproxy=""
       mmsc="http://pix.cspire.com"
       type="admin,fota,ota"
-      bearer="14"
       protocol="IPV4V6"
   />
   <apn carrier="CSpire ota"
@@ -12571,7 +12232,6 @@
       mmsproxy=""
       mmsc="http://pix.cspire.com"
       type="admin,fota,ota"
-      bearer="13"
       protocol="IPV4V6"
   />
   <apn carrier="CSpire internet"
@@ -12594,7 +12254,6 @@
       mmsproxy=""
       mmsc="http://pix.cspire.com"
       type="dun,pam"
-      bearer="13"
       protocol="IPV4V6"
   />
   <apn carrier="CSpire tether"
@@ -12606,7 +12265,6 @@
       mmsproxy=""
       mmsc="http://pix.cspire.com"
       type="dun,pam"
-      bearer="14"
       protocol="IPV4V6"
   />
   <apn carrier="CSpire"
@@ -12622,7 +12280,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="leaco"
       mcc="311"
@@ -12637,7 +12294,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Leaco IMS"
       mcc="311"
@@ -12648,7 +12304,6 @@
       mvno_match_data="leaco"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Leaco IMS"
       mcc="311"
@@ -12659,7 +12314,6 @@
       mvno_match_data="leaco"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Leaco FOTA"
       mcc="311"
@@ -12670,7 +12324,6 @@
       mvno_match_data="leaco"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Leaco FOTA"
       mcc="311"
@@ -12681,7 +12334,6 @@
       mvno_match_data="leaco"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Leaco"
       mcc="311"
@@ -12695,7 +12347,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Leaco"
       mcc="311"
@@ -12709,7 +12360,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="illinoisvalley"
       mcc="311"
@@ -12724,7 +12374,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Illinois IMS"
       mcc="311"
@@ -12735,7 +12384,6 @@
       mvno_match_data="illinoisvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Illinois IMS"
       mcc="311"
@@ -12746,7 +12394,6 @@
       mvno_match_data="illinoisvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Illinois FOTA"
       mcc="311"
@@ -12757,7 +12404,6 @@
       mvno_match_data="illinoisvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Illinois FOTA"
       mcc="311"
@@ -12768,7 +12414,6 @@
       mvno_match_data="illinoisvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Illinois valley"
       mcc="311"
@@ -12782,7 +12427,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Illinois valley"
       mcc="311"
@@ -12796,7 +12440,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="nemont"
       mcc="311"
@@ -12811,7 +12454,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Nemont IMS"
       mcc="311"
@@ -12822,7 +12464,6 @@
       mvno_match_data="nemont"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nemont IMS"
       mcc="311"
@@ -12833,7 +12474,6 @@
       mvno_match_data="nemont"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Nemont FOTA"
       mcc="311"
@@ -12844,7 +12484,6 @@
       mvno_match_data="nemont"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nemont FOTA"
       mcc="311"
@@ -12855,7 +12494,6 @@
       mvno_match_data="nemont"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Nemont"
       mcc="311"
@@ -12869,7 +12507,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Nemont"
       mcc="311"
@@ -12883,7 +12520,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="GCI WEB"
       mcc="311"
@@ -12929,7 +12565,6 @@
       type="default,dun"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="0"
       modem_cognitive="true"
       max_conns="1023"
@@ -12943,7 +12578,6 @@
       type="default,dun"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="0"
       modem_cognitive="true"
       max_conns="1023"
@@ -12956,7 +12590,6 @@
       type="fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="3"
       modem_cognitive="true"
       max_conns="1023"
@@ -12969,7 +12602,6 @@
       type="fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="3"
       modem_cognitive="true"
       max_conns="1023"
@@ -12995,7 +12627,6 @@
       type="ims,ia"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="2"
       modem_cognitive="true"
       max_conns="1023"
@@ -13009,7 +12640,6 @@
       type="cbs,mms"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       profile_id="4"
       modem_cognitive="true"
       max_conns="1023"
@@ -13023,7 +12653,6 @@
       type="cbs,mms"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       profile_id="4"
       modem_cognitive="true"
       max_conns="1023"
@@ -13042,7 +12671,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Chatmobrsa2 IMS"
       mcc="311"
@@ -13053,7 +12681,6 @@
       mvno_match_data="chatmobrsa2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobrsa2 IMS"
       mcc="311"
@@ -13064,7 +12691,6 @@
       mvno_match_data="chatmobrsa2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Chatmobrsa2 FOTA"
       mcc="311"
@@ -13075,7 +12701,6 @@
       mvno_match_data="chatmobrsa2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobrsa2 FOTA"
       mcc="311"
@@ -13086,7 +12711,6 @@
       mvno_match_data="chatmobrsa2"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Chatmobrsa2"
       mcc="311"
@@ -13100,7 +12724,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobrsa2"
       mcc="311"
@@ -13114,7 +12737,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="northwestcell"
       mcc="311"
@@ -13129,7 +12751,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="NW IMS"
       mcc="311"
@@ -13140,7 +12761,6 @@
       mvno_match_data="northwestcell"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="NW IMS"
       mcc="311"
@@ -13151,7 +12771,6 @@
       mvno_match_data="northwestcell"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="NW FOTA"
       mcc="311"
@@ -13162,7 +12781,6 @@
       mvno_match_data="northwestcell"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="NW FOTA"
       mcc="311"
@@ -13173,7 +12791,6 @@
       mvno_match_data="northwestcell"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Northwestcell"
       mcc="311"
@@ -13187,7 +12804,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Northwestcell"
       mcc="311"
@@ -13201,7 +12817,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="chatmobrsa1"
       mcc="311"
@@ -13216,7 +12831,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Chatmobrsa1 IMS"
       mcc="311"
@@ -13227,7 +12841,6 @@
       mvno_match_data="chatmobrsa1"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobrsa1 IMS"
       mcc="311"
@@ -13238,7 +12851,6 @@
       mvno_match_data="chatmobrsa1"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Chatmobrsa1 FOTA"
       mcc="311"
@@ -13249,7 +12861,6 @@
       mvno_match_data="chatmobrsa1"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobrsa1 FOTA"
       mcc="311"
@@ -13260,7 +12871,6 @@
       mvno_match_data="chatmobrsa1"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Chatmobrsa1"
       mcc="311"
@@ -13274,7 +12884,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobrsa1"
       mcc="311"
@@ -13288,7 +12897,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="bluegrass"
       mcc="311"
@@ -13303,7 +12911,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Bluegrass IMS"
       mcc="311"
@@ -13314,7 +12921,6 @@
       mvno_match_data="bluegrass"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Bluegrass IMS"
       mcc="311"
@@ -13325,7 +12931,6 @@
       mvno_match_data="bluegrass"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Bluegrass FOTA"
       mcc="311"
@@ -13336,7 +12941,6 @@
       mvno_match_data="bluegrass"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Bluegrass FOTA"
       mcc="311"
@@ -13347,7 +12951,6 @@
       mvno_match_data="bluegrass"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Bluegrass"
       mcc="311"
@@ -13361,7 +12964,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Bluegrass"
       mcc="311"
@@ -13375,7 +12977,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="ptci"
       mcc="311"
@@ -13390,7 +12991,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Ptci IMS"
       mcc="311"
@@ -13401,7 +13001,6 @@
       mvno_match_data="ptci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Ptci IMS"
       mcc="311"
@@ -13412,7 +13011,6 @@
       mvno_match_data="ptci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Ptci FOTA"
       mcc="311"
@@ -13423,7 +13021,6 @@
       mvno_match_data="ptci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Ptci FOTA"
       mcc="311"
@@ -13434,7 +13031,6 @@
       mvno_match_data="ptci"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Ptci"
       mcc="311"
@@ -13448,7 +13044,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Ptci"
       mcc="311"
@@ -13462,7 +13057,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Verizon"
       mcc="311"
@@ -13517,7 +13111,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="1"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13530,7 +13123,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="2"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13543,7 +13135,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="3"
   />
   <apn carrier="Sprint CdmaNai"
       mcc="311"
@@ -13555,7 +13146,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13568,7 +13158,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="9"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13581,7 +13170,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="10"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13594,7 +13182,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="11"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13603,7 +13190,6 @@
       type="ota"
       carrier_enabled="true"
       protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13612,7 +13198,6 @@
       type="ota"
       carrier_enabled="true"
       protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13625,7 +13210,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="15"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -13638,7 +13222,6 @@
       mmsport="80"
       mmsc="http://mmsc.vmobl.com:8088"
       type="default,mms"
-      bearer="16"
   />
   <apn carrier="24-7 WAP"
       mcc="311"
@@ -13798,7 +13381,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13809,7 +13391,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13820,7 +13401,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13831,7 +13411,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13842,7 +13421,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13853,7 +13431,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13864,7 +13441,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13875,7 +13451,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13886,7 +13461,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13897,7 +13471,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13908,7 +13481,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13919,7 +13491,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13930,7 +13501,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13941,7 +13511,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13952,7 +13521,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13963,7 +13531,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13974,7 +13541,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13985,7 +13551,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -13996,7 +13561,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14007,7 +13571,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14018,7 +13581,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14029,7 +13591,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14040,7 +13601,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14051,7 +13611,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14062,7 +13621,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14073,7 +13631,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14084,7 +13641,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14095,7 +13651,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14106,7 +13661,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14117,7 +13671,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14128,7 +13681,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14139,7 +13691,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14150,7 +13701,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14161,7 +13711,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14172,7 +13721,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14183,7 +13731,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14194,7 +13741,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14205,7 +13751,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14216,7 +13761,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14227,7 +13771,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14238,7 +13781,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14249,7 +13791,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14260,7 +13801,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14271,7 +13811,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14282,7 +13821,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14293,7 +13831,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14304,7 +13841,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14315,7 +13851,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14326,7 +13861,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14337,7 +13871,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14348,7 +13881,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14359,7 +13891,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14370,7 +13901,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14381,7 +13911,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14392,7 +13921,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14403,7 +13931,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14414,7 +13941,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14425,7 +13951,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14436,7 +13961,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14447,7 +13971,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14458,7 +13981,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14469,7 +13991,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14480,7 +14001,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14491,7 +14011,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14502,7 +14021,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14513,7 +14031,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14524,7 +14041,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14535,7 +14051,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14546,7 +14061,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14557,7 +14071,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14568,7 +14081,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14579,7 +14091,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14590,7 +14101,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14601,7 +14111,6 @@
       type="default,mms,dun,hipri,fota"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14612,7 +14121,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="4"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14623,7 +14131,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="5"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14634,7 +14141,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14645,7 +14151,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="7"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14656,7 +14161,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="8"
       mtu="1422"
   />
   <apn carrier="U.S. Cellular"
@@ -14667,7 +14171,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="12"
       mtu="1422"
   />
   <apn carrier="gsc"
@@ -14683,7 +14186,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Gsc IMS"
       mcc="311"
@@ -14694,7 +14196,6 @@
       mvno_match_data="gsc"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Gsc IMS"
       mcc="311"
@@ -14705,7 +14206,6 @@
       mvno_match_data="gsc"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Gsc FOTA"
       mcc="311"
@@ -14716,7 +14216,6 @@
       mvno_match_data="gsc"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Gsc FOTA"
       mcc="311"
@@ -14727,7 +14226,6 @@
       mvno_match_data="gsc"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Gsc"
       mcc="311"
@@ -14741,7 +14239,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Gsc"
       mcc="311"
@@ -14755,7 +14252,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="cox"
       mcc="311"
@@ -14770,7 +14266,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Cox IMS"
       mcc="311"
@@ -14781,7 +14276,6 @@
       mvno_match_data="cox"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Cox IMS"
       mcc="311"
@@ -14792,7 +14286,6 @@
       mvno_match_data="cox"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Cox FOTA"
       mcc="311"
@@ -14803,7 +14296,6 @@
       mvno_match_data="cox"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Cox FOTA"
       mcc="311"
@@ -14814,7 +14306,6 @@
       mvno_match_data="cox"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Cox"
       mcc="311"
@@ -14828,7 +14319,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Cox"
       mcc="311"
@@ -14842,7 +14332,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="srtcomm"
       mcc="311"
@@ -14857,7 +14346,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Srtcomm IMS"
       mcc="311"
@@ -14868,7 +14356,6 @@
       mvno_match_data="srtcomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Srtcomm IMS"
       mcc="311"
@@ -14879,7 +14366,6 @@
       mvno_match_data="srtcomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Srtcomm FOTA"
       mcc="311"
@@ -14890,7 +14376,6 @@
       mvno_match_data="srtcomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Srtcomm FOTA"
       mcc="311"
@@ -14901,7 +14386,6 @@
       mvno_match_data="srtcomm"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Srtcomm"
       mcc="311"
@@ -14915,7 +14399,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Srtcomm"
       mcc="311"
@@ -14929,7 +14412,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="unitedwireless"
       mcc="311"
@@ -14944,7 +14426,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="United IMS"
       mcc="311"
@@ -14955,7 +14436,6 @@
       mvno_match_data="unitedwireless"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="United IMS"
       mcc="311"
@@ -14966,7 +14446,6 @@
       mvno_match_data="unitedwireless"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="United FOTA"
       mcc="311"
@@ -14977,7 +14456,6 @@
       mvno_match_data="unitedwireless"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="United FOTA"
       mcc="311"
@@ -14988,7 +14466,6 @@
       mvno_match_data="unitedwireless"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Unitedwireless"
       mcc="311"
@@ -15002,7 +14479,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Unitedwireless"
       mcc="311"
@@ -15016,7 +14492,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="pinebelt"
       mcc="311"
@@ -15031,7 +14506,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Pinebelt IMS"
       mcc="311"
@@ -15042,7 +14516,6 @@
       mvno_match_data="pinebelt"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Pinebelt IMS"
       mcc="311"
@@ -15053,7 +14526,6 @@
       mvno_match_data="pinebelt"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Pinebelt FOTA"
       mcc="311"
@@ -15064,7 +14536,6 @@
       mvno_match_data="pinebelt"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Pinebelt FOTA"
       mcc="311"
@@ -15075,7 +14546,6 @@
       mvno_match_data="pinebelt"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
    />
   <apn carrier="Pinebelt"
       mcc="311"
@@ -15089,7 +14559,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Pinebelt"
       mcc="311"
@@ -15103,7 +14572,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
    />
   <apn carrier="TelAlaska Cellular"
       mcc="311"
@@ -15124,7 +14592,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="1"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15137,7 +14604,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="2"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15150,7 +14616,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="3"
   />
   <apn carrier="Sprint CdmaNai"
       mcc="311"
@@ -15162,7 +14627,6 @@
       authtype="3"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15175,7 +14639,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="9"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15188,7 +14651,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="10"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15201,7 +14663,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="11"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15209,7 +14670,6 @@
       apn="otasn"
       type="ota"
       protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15217,7 +14677,6 @@
       apn="otasn"
       type="ota"
       protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15230,7 +14689,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="15"
   />
   <apn carrier="Sprint"
       mcc="311"
@@ -15243,7 +14701,6 @@
       mmsport="80"
       mmsc="http://mm.myboostmobile.com"
       type="default,mms"
-      bearer="16"
   />
   <apn carrier="MobileNation"
       mcc="311"
@@ -15269,7 +14726,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Chariton IMS"
       mcc="311"
@@ -15280,7 +14736,6 @@
       mvno_match_data="charitonvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chariton IMS"
       mcc="311"
@@ -15291,7 +14746,6 @@
       mvno_match_data="charitonvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Chariton FOTA"
       mcc="311"
@@ -15302,7 +14756,6 @@
       mvno_match_data="charitonvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chariton FOTA"
       mcc="311"
@@ -15313,7 +14766,6 @@
       mvno_match_data="charitonvalley"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Chariton valley"
       mcc="311"
@@ -15327,7 +14779,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chariton valley"
       mcc="311"
@@ -15341,7 +14792,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Syringa Wireless"
       mcc="311"
@@ -15368,7 +14818,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Custer IMS"
       mcc="312"
@@ -15379,7 +14828,6 @@
       mvno_match_data="custer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Custer IMS"
       mcc="312"
@@ -15390,7 +14838,6 @@
       mvno_match_data="custer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Custer FOTA"
       mcc="312"
@@ -15401,7 +14848,6 @@
       mvno_match_data="custer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Custer FOTA"
       mcc="312"
@@ -15412,7 +14858,6 @@
       mvno_match_data="custer"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Custer"
       mcc="312"
@@ -15426,7 +14871,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Custer"
       mcc="312"
@@ -15440,7 +14884,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="chatmobility"
       mcc="312"
@@ -15455,7 +14898,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Chatmobility IMS"
       mcc="312"
@@ -15466,7 +14908,6 @@
       mvno_match_data="chatmobility"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Chatmobility IMS"
       mcc="312"
@@ -15477,7 +14918,6 @@
       mvno_match_data="chatmobility"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="chatmobility FOTA"
       mcc="312"
@@ -15488,7 +14928,6 @@
       mvno_match_data="chatmobility"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="chatmobility FOTA"
       mcc="312"
@@ -15499,7 +14938,6 @@
       mvno_match_data="chatmobility"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="chatmobility"
       mcc="312"
@@ -15513,7 +14951,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="chatmobility"
       mcc="312"
@@ -15527,7 +14964,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="NexTech Ota"
       mcc="312"
@@ -15538,7 +14974,6 @@
       mmsproxy=""
       mmsc="http://mms.ntwls.net/nex-tech/mms.php"
       type="admin,fota,ota"
-      bearer="14"
       protocol="IP"
   />
   <apn carrier="NexTech Ota"
@@ -15550,7 +14985,6 @@
       mmsproxy=""
       mmsc="http://mms.ntwls.net/nex-tech/mms.php"
       type="admin,fota,ota"
-      bearer="13"
       protocol="IP"
   />
   <apn carrier="NexTech Wireless"
@@ -15573,7 +15007,6 @@
       mmsproxy=""
       mmsc="http://mms.ntwls.net/nex-tech/mms.php"
       type="dun,pam"
-      bearer="14"
       protocol="IPV4V6"
   />
   <apn carrier="NexTech Tether"
@@ -15585,7 +15018,6 @@
       mmsproxy=""
       mmsc="http://mms.ntwls.net/nex-tech/mms.php"
       type="dun,pam"
-      bearer="13"
       protocol="IPV4V6"
   />
   <apn carrier="Sprint CdmaNai"
@@ -15598,7 +15030,6 @@
       type="default,mms"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15611,7 +15042,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="1"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15624,7 +15054,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="2"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15637,7 +15066,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="3"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15650,7 +15078,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="9"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15663,7 +15090,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="10"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15676,7 +15102,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="11"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15689,7 +15114,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="15"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15702,7 +15126,6 @@
       mmsport="80"
       mmsc="http://mms.sprintpcs.com"
       type="default,mms"
-      bearer="16"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15710,7 +15133,6 @@
       apn="otasn"
       type="ota"
       protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Sprint"
       mcc="312"
@@ -15718,7 +15140,6 @@
       apn="otasn"
       type="ota"
       protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Blue Wireless"
       mcc="312"
@@ -15874,7 +15295,6 @@
       carrier_enabled="false"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="6"
   />
   <apn carrier="Openmobile IMS"
       mcc="330"
@@ -15885,7 +15305,6 @@
       mvno_match_data="openmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Openmobile IMS"
       mcc="330"
@@ -15896,7 +15315,6 @@
       mvno_match_data="openmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Openmobile FOTA"
       mcc="330"
@@ -15907,7 +15325,6 @@
       mvno_match_data="openmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Openmobile FOTA"
       mcc="330"
@@ -15918,7 +15335,6 @@
       mvno_match_data="openmobile"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="Openmobile"
       mcc="330"
@@ -15932,7 +15348,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="Openmobile"
       mcc="330"
@@ -15946,7 +15361,6 @@
       type="default,mms,dun,supl"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="14"
   />
   <apn carrier="INTERNET CLARO"
       mcc="330"
@@ -24195,7 +23609,6 @@
       mnc="03"
       apn="mobile.three.com.hk"
       bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|15|16|17|20"
-      bearer="18"
       type="default,supl"
   />
   <apn carrier="APN_NAME_CTNET"
@@ -24824,7 +24237,6 @@
       user_editable="0"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="19"
       bearer_bitmask="13|14"
   />
   <apn carrier="APN_NAME_CTMMS"
@@ -24843,7 +24255,6 @@
       user_editable="0"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="19"
       bearer_bitmask="13|14"
   />
   <apn carrier="APN_NAME_CTWAP"
@@ -24859,7 +24270,6 @@
       user_editable="0"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="19"
       bearer_bitmask="13|14"
   />
   <!-- ctnet for Macau-->
@@ -25451,7 +24861,6 @@
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
       bearer_bitmask="14|18|19"
-      bearer="20"
   />
   <apn carrier="APN_NAME_CTMMS"
       apn="ctwap"
@@ -25465,7 +24874,6 @@
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
       bearer_bitmask="14|18|19"
-      bearer="20"
   />
   <apn carrier="APN_NAME_CTWAP"
       apn="ctwap"
@@ -25476,7 +24884,6 @@
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
       bearer_bitmask="14|18|19"
-      bearer="20"
   />
   <!--Use CT 3GPP APN profile on eHRPD for China MainLand-->
   <apn carrier="APN_NAME_CTNET"
@@ -25487,7 +24894,6 @@
       user_editable="0"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="APN_NAME_CTMMS"
       apn="ctwap"
@@ -25500,7 +24906,6 @@
       user_editable="0"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <apn carrier="APN_NAME_CTWAP"
       apn="ctwap"
@@ -25510,7 +24915,6 @@
       user_editable="0"
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
-      bearer="13"
   />
   <!--CT 3GPP2 APN profile for China MainLand-->
   <apn carrier="APN_NAME_CTMMS"
