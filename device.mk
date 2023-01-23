@@ -395,9 +395,7 @@ PRODUCT_PACKAGES += \
 	libarcsoft_panorama_burstcapture \
 	libarcsoft_singlecam_bokeh \
 	libarcsoft_videoautozoom \
-	libarcsoft_videostabs \
-	libmpbase \
-	libmpbase.vendor
+	libarcsoft_videostabs
 
 # Feature flags for camera
 PRODUCT_COPY_FILES += \
