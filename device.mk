@@ -365,10 +365,6 @@ PRODUCT_PACKAGES += \
 	camera.msm8953 \
 	libcamera2ndk_vendor \
 	libhal_dbg \
-	libjni_burstpmk \
-	libjni_imageutil \
-	libjni_snapcammosaic \
-	libjni_snapcamtinyplanet \
 	libmm-qcamera \
 	libmmcamera_interface \
 	libmmjpeg_interface \
@@ -396,8 +392,7 @@ PRODUCT_PACKAGES += \
 	libarcsoft_singlecam_bokeh \
 	libarcsoft_videoautozoom \
 	libarcsoft_videostabs \
-	libmpbase \
-	libmpbase.vendor
+	libmpbase
 
 # Feature flags for camera
 PRODUCT_COPY_FILES += \
