@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="storage_wizard_init_v2_internal_summary" product="default">"Als je kiest voor intern/telefoon geheugen, dan vergroot je de ruimte voor het opslaan van data in je apps. &lt;a href="https://support.google.com/android/answer/12153449"&gt;Meer informatie over hoe je een SD-kaart instelt&lt;/a&gt;."</string>
+    <string name="storage_wizard_init_v2_external_summary">"Als je kiest voor extern geheugen, maak je het mogelijk om foto\'s, video\'s of andere data op te slaan. &lt;a href="https://support.google.com/android/answer/12153449"&gt;Meer informatie over hoe je een SD-kaart instelt&lt;/a&gt;."</string>
+</resources>

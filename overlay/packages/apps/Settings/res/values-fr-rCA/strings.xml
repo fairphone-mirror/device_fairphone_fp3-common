@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="storage_wizard_init_v2_internal_summary" product="default">"Si vous souhaitez augmenter l\'espace de stockage pour vos applications, choisir un stockage interne/téléphone rend cela possible. &lt;a href="https://support.google.com/android/answer/12153449"&gt;En savoir plus sur la configuration d\'une carte SD&lt;/a&gt;."</string>
+    <string name="storage_wizard_init_v2_external_summary">"Si vous souhaitez sauvegarder des photos, des vidéos ou d\'autres données, choisir un stockage externe/portable rend cela possible. &lt;a href="https://support.google.com/android/answer/12153449"&gt;En savoir plus sur la configuration d\'une carte SD&lt;/a&gt;."</string>
+</resources>
