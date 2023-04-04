@@ -433,7 +433,7 @@ PRODUCT_PACKAGES += \
 	librmnetctl
 
 # IPV4
-PRODUCT_VENDOR_PROPERTIES += \
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
 	persist.vendor.data.profile_update=true
 
 PRODUCT_VENDOR_PROPERTIES += ro.telephony.iwlan_operation_mode=legacy
