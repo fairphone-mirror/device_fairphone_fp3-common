@@ -355,7 +355,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
       <boolean name="hide_enhanced_4g_lte_bool" value="true" />
       <boolean name="editable_enhanced_4g_lte_bool" value="false" />
       <boolean name="carrier_default_wfc_ims_enabled_bool" value="false" />
-      <boolean name="editable_wfc_mode_bool" value="false"/>
+      <boolean name="editable_wfc_mode_bool" value="true"/>
+      <boolean name="editable_wfc_roaming_mode_bool" value="true"/>
       <boolean name="hide_wfc_ims_bool" value="false"/>
       <boolean name="allow_ussd_requests_via_telephony_manager_bool" value="false" />
       <boolean name="aliasEnabled" value="true" />
