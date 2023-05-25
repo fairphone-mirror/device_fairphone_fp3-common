@@ -365,6 +365,7 @@ PRODUCT_PACKAGES += \
 	camera.msm8953 \
 	libcamera2ndk_vendor \
 	libhal_dbg \
+	libjni_burstpmk \
 	libmm-qcamera \
 	libmmcamera_interface \
 	libmmjpeg_interface \
