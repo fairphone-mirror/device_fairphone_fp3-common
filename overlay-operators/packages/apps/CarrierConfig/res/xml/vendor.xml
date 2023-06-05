@@ -215,6 +215,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="hide_ims_apn_bool" value="true"/>
         <int name="wfc_spn_format_idx_int" value="1" />
         <int name="wfc_data_spn_format_idx_int" value="1" />
+        <string name="carrier_name_string">Vodafone NL</string>
         <boolean name="enabledMMS" value="false" />
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true"/>
         <boolean name="show_4g_for_lte_data_icon_bool" value="true"/>

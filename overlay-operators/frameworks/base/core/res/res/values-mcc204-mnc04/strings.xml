@@ -20,7 +20,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
      <string-array name="wfcSpnFormats">
          <item>%s</item>
-         <item>%s NL Wifi</item>
+         <item>%s Wifi</item>
      </string-array>
     <string name="sim_default_name">KAART "<xliff:g id="slot_id">%1$s</xliff:g>"</string>
 </resources>
