@@ -24,6 +24,9 @@ $(call inherit-product-if-exists, vendor/fairphone/fp3-common/device-vendor.mk)
 
 $(call inherit-product, build/make/target/product/product_launched_with_p.mk)
 
+# Enable support for APEX updates
+$(call inherit-product, build/make/target/product/updatable_apex.mk)
+
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
 # Inherit generic AOSP content for telephony based 64-bit devices
