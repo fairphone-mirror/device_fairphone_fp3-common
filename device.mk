@@ -828,9 +828,7 @@ PRODUCT_VENDOR_PROPERTIES += ro.control_privapp_permissions=enforce
 
 # Protobuf
 PRODUCT_PACKAGES += \
-	libprotobuf-cpp-full \
-	libprotobuf-cpp-full-vendorcompat \
-	libprotobuf-cpp-lite-vendorcompat
+	libprotobuf-cpp-full
 
 
 # include additional QCOM build utilities
