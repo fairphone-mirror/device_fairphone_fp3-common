@@ -1163,6 +1163,7 @@
       password="orange"
       authtype="1"
       type="default"
+      user_editable="false"
   />
   <apn carrier="Orange MMS"
       mcc="214"
@@ -1175,6 +1176,16 @@
       mmsport="8080"
       authtype="1"
       type="mms"
+      user_editable="false"
+  />
+  <apn carrier="Orange Internet PC"
+      mcc="214"
+      mnc="03"
+      apn="internet"
+      user="orange"
+      password="orange"
+      type="default"
+      user_editable="false"
   />
   <apn carrier="Yoigo Internet"
       mcc="214"
