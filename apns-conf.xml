@@ -979,16 +979,7 @@
       mmsport="8080"
       protocol="IPV4V6"
       roaming_protocol="IP"
-      type="default,hipri,mms"
-  />
-  <apn carrier="SFR option modem"
-      carrier_id = "27"
-      mcc="208"
-      mnc="10"
-      apn="websfr"
-      protocol="IPV4V6"
-      roaming_protocol="IP"
-      type="dun"
+      type="default,hipri,mms,dun"
   />
 
   <apn carrier="Free"
