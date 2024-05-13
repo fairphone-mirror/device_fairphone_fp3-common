@@ -549,8 +549,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="minMessageCountPerThread" value="-1" />
         <boolean name="smsUsesSimpleCharactersOnly" value="true" />
         <string name="default_vm_number_string">242</string>
-        <string-array name="unloggable_numbers_string_array" num="1">
+        <string-array name="unloggable_numbers_string_array" num="2">
             <item value="900018018" />
+            <item value="024" />
         </string-array>
         <int name="emergency_notification_delay_int" value="0" />
         <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
