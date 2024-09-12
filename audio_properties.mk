@@ -43,9 +43,9 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_VENDOR_PROPERTIES += \
 	audio.deep_buffer.media=true
 
-#enable voice path for PCM VoIP by default
+#Disable voice path for PCM VoIP by default
 PRODUCT_VENDOR_PROPERTIES += \
-	vendor.voice.path.for.pcm.voip=true
+	vendor.voice.path.for.pcm.voip=false
 
 #Enable multi channel aac through offload
 PRODUCT_VENDOR_PROPERTIES += \
