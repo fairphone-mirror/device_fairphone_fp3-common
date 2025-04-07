@@ -102,6 +102,7 @@ AB_OTA_PARTITIONS := \
 	tz \
 	vbmeta \
 	boot \
+	splash \
 	system \
 	vendor
 
