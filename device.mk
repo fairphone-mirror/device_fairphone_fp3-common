@@ -37,22 +37,7 @@ PRODUCT_MANUFACTURER := Fairphone
 PRODUCT_BRAND := Fairphone
 
 
-# Allow using custom and expressive names for our Android flavors while in fact
-# targeting the same model with all of them.
-PRODUCT_BUILD_PROP_OVERRIDES += PRODUCT_MODEL=FP3 PRODUCT_NAME=FP3 TARGET_PRODUCT=FP3
-
-
 TARGET_SYSTEM_PROP := $(FP_PATH)/system.prop
-
-# Define the build number based on the product flavour and on the build manifest
-# revision
-ifneq (,$(strip $(PRODUCT_FLAVOR)))
-  _BUILD_MANIFEST_REV := $(shell (git -C $(TOPDIR).repo/manifests rev-parse --short=8 HEAD))
-  BUILD_NUMBER := $(PRODUCT_FLAVOR)-$(_BUILD_MANIFEST_REV)
-  HAS_BUILD_NUMBER := true
-else
-  $(error PRODUCT_FLAVOR must be defined)
-endif
 
 
 # Define SPL for boot & vendor
