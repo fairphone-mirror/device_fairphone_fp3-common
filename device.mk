@@ -1024,7 +1024,7 @@ PRODUCT_VENDOR_OVERRIDES += \
 # Call the proprietary setup
 FP3_PROPRIETARY_PATH := device/fairphone/fp3-proprietary
 
-DEVICE_BLOB_VERSION := 6.A.034
+DEVICE_BLOB_VERSION := 7.A.001
 
 GET_BLOBS_CMD = vendor/fairphone/tools/bin/get_blobs.py --device FP3 --build-id $(DEVICE_BLOB_VERSION) --blobs-dir $(FP3_PROPRIETARY_PATH)
 
