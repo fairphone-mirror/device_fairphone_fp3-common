@@ -442,6 +442,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string-array name="read_only_apn_types_string_array" num="0" />
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="support_no_reply_timer_for_cfnry_bool" value="false" />
+        <string name="default_vm_number_string">123</string>
     </carrier_config>
 
     <carrier_config mcc="208" mnc="11">
