@@ -5715,15 +5715,6 @@
       type="mms"
   />
 
-  <apn carrier="TEF Germany IA"
-      mcc="262"
-      mnc="03"
-      apn="internet"
-      type="ia"
-      protocol="IPV4V6"
-      roaming_protocol="IPV4V6"
-  />
-
   <apn carrier="Internet"
       mcc="262"
       mnc="06"
